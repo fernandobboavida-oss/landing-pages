@@ -1,0 +1,63 @@
+/* Rastreio das landing pages da House Iguaçu Car.
+   Preencha os dois IDs abaixo. Vazio = aquela ferramenta não carrega. */
+(function () {
+  var PIXEL_ID = "";    // ID do pixel do Meta (15 dígitos)
+  var CLARITY_ID = "";  // ID do projeto no Microsoft Clarity
+
+  var carro = (document.body && document.body.getAttribute("data-carro")) || "";
+
+  if (PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+    if (carro) fbq('track', 'ViewContent', {content_name: carro, content_type: 'vehicle'});
+  }
+
+  if (CLARITY_ID) {
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", CLARITY_ID);
+    if (carro) window.clarity("set", "carro", carro);
+  }
+
+  // Evento comum às duas ferramentas. Contact é evento padrão do Meta; os outros são personalizados.
+  window.lpTrack = function (nome, dados) {
+    dados = dados || {};
+    if (carro) dados.content_name = carro;
+    try {
+      if (window.fbq) {
+        if (nome === "Contact") fbq("track", "Contact", dados);
+        else fbq("trackCustom", nome, dados);
+      }
+    } catch (e) {}
+    try { if (window.clarity) window.clarity("event", nome + (dados.botao ? "_" + dados.botao : "") + (dados.video ? "_" + dados.video : "")); } catch (e) {}
+  };
+
+  // Aviso de cookies (mesmo modelo do site da loja: aviso com botão "Entendi").
+  var KEY = "hc_cookies_ok";
+  var visto = false;
+  try { visto = localStorage.getItem(KEY) === "1"; } catch (e) {}
+  if (!visto) {
+    var box = document.createElement("div");
+    box.setAttribute("role", "region");
+    box.setAttribute("aria-label", "Aviso de cookies");
+    box.style.cssText = "position:fixed;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:20;max-width:560px;margin:0 auto;background:#fff;color:#1e293b;border:1px solid #e2e5ea;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,.18);padding:14px 16px;font:14px/1.45 Roboto,system-ui,sans-serif;display:flex;gap:12px;align-items:center;flex-wrap:wrap";
+    var p = document.createElement("p");
+    p.style.cssText = "margin:0;flex:1 1 260px";
+    p.appendChild(document.createTextNode("Usamos cookies para medir as visitas e melhorar nossos anúncios. Veja a nossa "));
+    var a = document.createElement("a");
+    a.href = "/privacidade/"; a.textContent = "política de privacidade"; a.style.color = "#000399";
+    p.appendChild(a); p.appendChild(document.createTextNode("."));
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = "Entendi";
+    b.style.cssText = "background:#000399;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:700 14px Roboto,system-ui,sans-serif;cursor:pointer;min-height:44px";
+    b.onclick = function () { try { localStorage.setItem(KEY, "1"); } catch (e) {} box.remove(); };
+    box.appendChild(p); box.appendChild(b);
+    var add = function () { document.body.appendChild(box); };
+    if (document.body) add(); else document.addEventListener("DOMContentLoaded", add);
+  }
+})();
