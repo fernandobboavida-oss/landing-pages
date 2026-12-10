@@ -87,3 +87,7 @@ section.band:first-of-type{padding-top:8px}
 .ops-det[open]>summary::after{content:"–"}
 .ops-det[open]>summary{margin-bottom:16px}
 footer a{display:inline-block;padding:8px 0}
+.laudo{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}
+.laudo img{display:block;width:100%;height:auto;border:1px solid #d9dde3;border-radius:6px}
+.laudo h2{margin-top:0}
+@media(max-width:520px){.laudo{grid-template-columns:96px minmax(0,1fr);gap:14px}}
