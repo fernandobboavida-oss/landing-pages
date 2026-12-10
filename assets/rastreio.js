@@ -1,8 +1,8 @@
 /* Rastreio das landing pages da House Iguaçu Car.
    Preencha os dois IDs abaixo. Vazio = aquela ferramenta não carrega. */
 (function () {
-  var PIXEL_ID = "";    // ID do pixel do Meta (15 dígitos)
-  var CLARITY_ID = "";  // ID do projeto no Microsoft Clarity
+  var PIXEL_ID = "302617614575736";  // ID do pixel do Meta (15 dígitos)
+  var CLARITY_ID = "zr02mahrst";  // ID do projeto no Microsoft Clarity
 
   var carro = (document.body && document.body.getAttribute("data-carro")) || "";
 
