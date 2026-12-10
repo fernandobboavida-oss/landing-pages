@@ -25,3 +25,9 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 6. Laudo cautelar em PDF com placa, chassi, motor, etiquetas, QR codes e número do laudo borrados; prévia aprovada pelo Fernando antes de publicar.
 7. No Meta: campanha da landing page com `[LP]` no nome; anúncio direto ao WhatsApp com o nome do carro no nome do anúncio.
 8. Depois de publicar: incluir a página na lista do painel (dataset `paginas`) com o mesmo nome de carro.
+
+## Botão no site da loja (houseiguacucar.com.br)
+- Auto Certo → Meu Site → Avançado → Scripts → "Botão landing page" (corpo, todas as páginas).
+- Para cada página nova, acrescentar no objeto `LP` a linha `"<código do veículo no Auto Certo>":"<pasta>"`.
+- O link usa `?utm_source=atendimento` (decisão do Fernando): pixel desligado e mensagem "(ref atendimento)".
+- Clarity do site da loja: projeto "Site House Car" (zr42wiiiza), separado do projeto das landing pages.
