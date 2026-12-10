@@ -6,6 +6,12 @@
 
   var carro = (document.body && document.body.getAttribute("data-carro")) || "";
 
+  // Link enviado pelo atendimento (?utm_source=atendimento): o pixel do Meta não dispara,
+  // para as visitas de quem já é cliente não se misturarem com as do anúncio.
+  var origem = "";
+  try { origem = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase(); } catch (e) {}
+  if (origem === "atendimento") PIXEL_ID = "";
+
   if (PIXEL_ID) {
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -22,6 +28,7 @@
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", CLARITY_ID);
     if (carro) window.clarity("set", "carro", carro);
+    window.clarity("set", "origem", origem || "direto");
   }
 
   // Evento comum às duas ferramentas. Contact é evento padrão do Meta; os outros são personalizados.
