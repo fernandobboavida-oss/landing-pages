@@ -11,6 +11,7 @@
 <meta property="og:description" content="7 lugares, V6 3.6 4x4 automático. R$ 69.900. Fotos, vídeos e WhatsApp.">
 <meta property="og:image" content="https://www.housecar.com.br/durango-2013/site1.jpg">
 <script src="/assets/rastreio.js" defer></script>
+<script src="/assets/autoplay.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -110,7 +111,7 @@ footer{font-size:13px;color:var(--mut);text-align:center;background:#f1f1f1}
 <section class="band">
   <div class="wrap hero">
     <div class="vbox">
-      <div class="vwrap hero-v"><video id="apres" src="apresentacao.mp4" poster="apresentacao-capa.jpg" autoplay muted loop playsinline preload="auto"></video><button type="button" class="som" id="som"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Toque para ouvir</button></div>
+      <div class="vwrap hero-v"><video id="apres" data-autoplay src="apresentacao.mp4" poster="apresentacao-capa.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto"></video><button type="button" class="som" id="som" data-som><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Toque para ouvir</button></div>
       <p class="vcap">Apresentação do carro, gravada na loja.</p>
     </div>
     <div class="card ficha">
@@ -259,10 +260,6 @@ tr.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="Arro
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS}?text=${encodeURIComponent(msg(a.dataset.wa))}`;a.target="_blank";a.rel="noopener";});
 document.querySelectorAll("[data-wa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("Contact",{botao:a.dataset.wa});}catch(e){}}));
 document.querySelectorAll("video").forEach(vd=>{let ok=false;const fire=()=>{if(ok||vd.muted)return;ok=true;try{window.lpTrack&&lpTrack("VideoPlay",{video:(vd.getAttribute("src")||"").replace(".mp4","")});}catch(e){}};vd.addEventListener("play",fire);vd.addEventListener("volumechange",()=>{if(!vd.paused)fire();});});
-const v=document.getElementById("apres"),som=document.getElementById("som");
-const comSom=()=>{v.muted=false;v.loop=false;v.controls=true;try{v.currentTime=0;}catch(e){}const p=v.play();if(p&&p.catch)p.catch(()=>{});som.hidden=true;};
-som.addEventListener("click",comSom);
-const p0=v.play();if(p0&&p0.catch)p0.catch(()=>{v.controls=true;som.textContent="Assistir com som";});
 }
 </script>
 </body>
