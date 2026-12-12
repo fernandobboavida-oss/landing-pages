@@ -10,7 +10,7 @@ Páginas de cada carro que recebem o clique dos anúncios do Meta, publicadas em
 Mantido pelo Claude a pedido do Fernando. Gestão das páginas: painel "Landing pages" no claude.ai.
 
 ## Atualizar arquivos comuns
-Sempre que mudar algo em `assets/` (rastreio.js, autoplay.js, landing.css), troque o `?v=` nos links das páginas,
+Sempre que mudar algo em `assets/` (rastreio.js, autoplay.js, galeria.js, landing.css), troque o `?v=` nos links das páginas,
 senão o celular do cliente pode usar a cópia antiga por até 10 minutos.
 
 ## Padrão obrigatório para cada nova landing page
@@ -21,7 +21,7 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 2. `data-carro` no `<body>` com o nome curto do carro, **igual ao campo `carro` da lista de páginas do painel** (ex.: `Durango 2013`).
 3. Mensagem do WhatsApp sempre no formato `Vi a página do <carro> e quero ... (ref <origem>)`. A origem vem de `utm_source` (ou `ref`/hash).
 4. Dois links por página: `?utm_source=meta` só no anúncio (pixel mede); `?utm_source=atendimento` para a equipe enviar ao cliente (pixel desligado; Clarity marca a origem).
-5. Rastreio: `/assets/rastreio.js` (pixel 2720605281597909 da conta HOUSE CAR + Clarity zr02mahrst), `/assets/autoplay.js` (vídeo de apresentação começa sozinho) e `/assets/landing.css` (responsivo). Sempre com `?v=<hash>`.
+5. Rastreio: `/assets/rastreio.js` (pixel 2720605281597909 da conta HOUSE CAR + Clarity zr02mahrst), `/assets/autoplay.js` (vídeo de apresentação começa sozinho; toque no vídeo liga o som), `/assets/galeria.js` (foto em tela cheia ao tocar) e `/assets/landing.css` (responsivo). Sempre com `?v=<hash>`.
 6. Laudo cautelar em PDF com placa, chassi, motor, etiquetas, QR codes e número do laudo borrados; prévia aprovada pelo Fernando antes de publicar.
 7. No Meta: campanha da landing page com `[LP]` no nome; anúncio direto ao WhatsApp com o nome do carro no nome do anúncio.
 8. Depois de publicar: incluir a página na lista do painel (dataset `paginas`) com o mesmo nome de carro.

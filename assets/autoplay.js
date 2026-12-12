@@ -59,6 +59,9 @@
         try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
         botao.hidden = true;
       });
+      // Toque no próprio vídeo (antes de ligar o som) faz o mesmo que o botão.
+      v.style.cursor = "pointer";
+      v.addEventListener("click", function () { if (!comSom) botao.click(); });
     }
   }
 
