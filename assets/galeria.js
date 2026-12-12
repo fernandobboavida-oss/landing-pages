@@ -1,14 +1,7 @@
 /* Fotos em tela cheia: tocar numa foto da galeria (.track img) abre a foto grande,
-   com setas, fechar (X ou Esc) e deslizar para os lados. Padrão de todas as landing pages.
-   Barra fixa de baixo: tocar em qualquer parte dela (nome e preço do carro) faz o mesmo que o botão WhatsApp. */
+   com setas, fechar (X ou Esc) e deslizar para os lados. Padrão de todas as landing pages. */
 (function () {
   function iniciar() {
-    var barra = document.querySelector(".bar");
-    var zapBarra = barra && barra.querySelector("[data-wa]");
-    if (zapBarra) {
-      barra.style.cursor = "pointer";
-      barra.addEventListener("click", function (e) { if (!e.target.closest("a")) zapBarra.click(); });
-    }
     var track = document.getElementById("track");
     if (!track) return;
     var cx, lista, atual = 0;
