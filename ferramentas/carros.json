@@ -549,9 +549,11 @@
      "Ar-condicionado",
      "Ar quente",
      "Bancos de couro",
-     "Volante com regulagem de altura",
+     "Direção elétrica",
      "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
      "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
      "Porta-copos"
     ]
    ],
@@ -563,10 +565,9 @@
      "Retrovisores elétricos",
      "Travas elétricas",
      "Chave presencial",
-     "Alarme",
      "Porta-malas elétrico",
-     "Limpador traseiro",
-     "Desembaçador traseiro"
+     "Desembaçador traseiro",
+     "Limpador traseiro"
     ]
    ],
    [
@@ -576,35 +577,33 @@
      "Airbag passageiro",
      "Freios ABS",
      "ISOFIX",
-     "Encosto de cabeça traseiro",
+     "Alarme",
      "Sensor de estacionamento",
      "Câmera de ré",
-     "Farol de milha",
-     "Farol de neblina",
      "Assistente de partida em rampa"
     ]
    ],
    [
     "Tecnologia",
     [
-     "Direção elétrica",
-     "Piloto automático",
-     "Start-stop",
-     "Computador de bordo",
      "Multimídia",
      "Entrada USB",
-     "Controle de som no volante"
+     "Controle de som no volante",
+     "Computador de bordo",
+     "Piloto automático",
+     "Start-stop"
     ]
    ],
    [
     "Externo",
     [
      "Rodas de liga leve",
+     "Farol de neblina",
+     "Farol de milha",
      "Para-choques na cor do veículo"
     ]
    ]
   ],
-  "opcionais_parcial": true,
   "fotos": 9,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este Ka está com o IPVA pago e licenciado.",
   "avaliacoes": [
