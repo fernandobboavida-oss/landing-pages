@@ -6,11 +6,11 @@
 
   var carro = (document.body && document.body.getAttribute("data-carro")) || "";
 
-  // Link enviado pelo atendimento (?utm_source=atendimento): o pixel do Meta não dispara,
-  // para as visitas de quem já é cliente não se misturarem com as do anúncio.
+  // Link do atendimento (?utm_source=atendimento) ou do botão no site da loja (?utm_source=site): o pixel do Meta não dispara,
+  // para essas visitas não se misturarem com as do anúncio.
   var origem = "";
   try { origem = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase(); } catch (e) {}
-  if (origem === "atendimento") PIXEL_ID = "";
+  if (origem === "atendimento" || origem === "site") PIXEL_ID = "";
 
   if (PIXEL_ID) {
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
