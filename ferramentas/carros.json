@@ -1,0 +1,625 @@
+{
+ "cruze-2019": {
+  "nome": "Cruze 2019",
+  "marca": "CHEVROLET",
+  "ano": "2018/2019",
+  "km": 245325,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": "Prata",
+  "portas": 4,
+  "preco": 69900,
+  "fipe": 90416,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "LTZ 1.4 Turbo 16V · flex · automático · 4 portas",
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão"
+  ],
+  "destaques": [
+   [
+    "Motor 1.4 turbo",
+    "câmbio automático"
+   ],
+   [
+    "Documentação em dia",
+    "sem restrições"
+   ],
+   [
+    "Multimídia original",
+    "do carro"
+   ],
+   [
+    "Controle de estabilidade",
+    "e de tração"
+   ],
+   [
+    "Pintura original",
+    "e 4 pneus novos"
+   ]
+  ],
+  "opcionais": [],
+  "fotos": 13,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Cruze está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Cinthia R.",
+    "Uma ótima experiência, atenção e transparência."
+   ],
+   [
+    "Fabio A.",
+    "Esse é o segundo veículo que adquiro nesta loja … super indico a House Car."
+   ],
+   [
+    "Michael P.",
+    "Atendimento de excelência da consultora Camila, cumpriram tudo que foi acordado!"
+   ]
+  ],
+  "descricao": "Chevrolet Cruze 2019 LTZ 1.4 Turbo automático por R$ 69.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "LTZ 1.4 Turbo automático. R$ 69.900. Fotos e WhatsApp."
+ },
+ "onix-2024": {
+  "nome": "Onix Plus 2024",
+  "marca": "CHEVROLET",
+  "ano": "2023/2024",
+  "km": 64984,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": "Preto",
+  "portas": 4,
+  "preco": 74900,
+  "fipe": null,
+  "versao_linha": "Sedan Plus LT 1.0 Turbo 12V · flex · automático · 4 portas",
+  "selos": [
+   "Único dono",
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
+  "destaques": [
+   [
+    "Motor 1.0 turbo",
+    "câmbio automático"
+   ],
+   [
+    "Multimídia",
+    "com Apple CarPlay e Bluetooth"
+   ],
+   [
+    "Câmera de ré",
+    "e sensor de estacionamento"
+   ],
+   [
+    "Segurança",
+    "airbags, ABS e ISOFIX"
+   ],
+   [
+    "Único dono",
+    "e 4 pneus novos"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Volante com regulagem de altura",
+     "Banco do motorista com ajuste de altura",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
+     "Porta-copos",
+     "Insufilm"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Vidros elétricos traseiros",
+     "Retrovisores elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "ISOFIX",
+     "Alarme",
+     "Assistente de partida em rampa"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Apple CarPlay",
+     "Bluetooth",
+     "Entrada USB",
+     "Controle de som no volante",
+     "Computador de bordo",
+     "Controle de velocidade",
+     "Câmera de ré",
+     "Sensor de estacionamento"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Rodas de liga leve",
+     "Farol de milha",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "opcionais_parcial": true,
+  "fotos": 10,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Verônica R.",
+    "Comprei um Corolla 2012 na House Car, atendimento excelente e negociação transparente. Recomendo a todos!"
+   ],
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Junior F.",
+    "Fui muito bem atendido pela Camila, que me deu total atenção no meu contato, me orientando em cada duvida que iria surgindo no atendimento."
+   ]
+  ],
+  "descricao": "Chevrolet Onix Plus 2024 LT 1.0 Turbo automático, único dono, por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "LT 1.0 Turbo automático, único dono. R$ 74.900. Fotos e WhatsApp."
+ },
+ "onix-2018": {
+  "nome": "Onix 2018",
+  "marca": "CHEVROLET",
+  "ano": "2017/2018",
+  "km": 27927,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Prata",
+  "portas": 4,
+  "preco": 59900,
+  "fipe": null,
+  "versao_linha": "LT 1.4 8V · flex · manual · 4 portas",
+  "selos": [
+   "Único dono",
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
+  "destaques": [
+   [
+    "27.927 km",
+    "único dono"
+   ],
+   [
+    "Multimídia",
+    "com Bluetooth e USB"
+   ],
+   [
+    "Câmera de ré",
+    "e computador de bordo"
+   ],
+   [
+    "Ar-condicionado",
+    "e direção hidráulica"
+   ],
+   [
+    "Airbags e ABS",
+    "motorista e passageiro"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção hidráulica",
+     "Volante com regulagem de altura",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro",
+     "Limpador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Bluetooth",
+     "Entrada USB",
+     "Controle de som no volante",
+     "Computador de bordo",
+     "Câmera de ré"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Rodas de liga leve",
+     "Farol de milha",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "opcionais_parcial": true,
+  "fotos": 10,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Fabio P.",
+    "Veículos novos, preços justo e atendimento tranquilo sem aquela afobação de vendedor tentando te empurrar carro. Equipe nota 10 super recomendo."
+   ],
+   [
+    "Roberta M.",
+    "Definitivamente a House é diferenciada, excelência no atendimento, nunca fui tão bem atendida."
+   ],
+   [
+    "Juli D.",
+    "Ótima loja! Seu Sérgio e o Igor foram nota 10. Recomendo."
+   ]
+  ],
+  "descricao": "Chevrolet Onix 2018 LT 1.4 com 27.927 km, único dono, por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "LT 1.4 com 27.927 km, único dono. R$ 59.900. Fotos e WhatsApp."
+ },
+ "onix-2022": {
+  "nome": "Onix Plus 2022",
+  "marca": "CHEVROLET",
+  "ano": "2022/2022",
+  "km": 117650,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Preto",
+  "portas": 4,
+  "preco": 59900,
+  "fipe": 63476,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "Sedan Plus LT 1.0 12V · flex · manual · 4 portas",
+  "selos": [
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
+  "destaques": [
+   [
+    "Multimídia",
+    "com Apple CarPlay e Android Auto"
+   ],
+   [
+    "Câmera de ré",
+    "e chave presencial"
+   ],
+   [
+    "Start-stop",
+    "e assistente de partida em rampa"
+   ],
+   [
+    "Capas sob medida",
+    "em couro ecológico"
+   ],
+   [
+    "Câmbio manual",
+    "e 4 pneus novos"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Retrovisores elétricos",
+     "Travas elétricas"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme",
+     "Assistente de partida em rampa"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Apple CarPlay",
+     "Câmera de ré",
+     "Controle de som no volante",
+     "Controle de velocidade",
+     "Chave presencial",
+     "Computador de bordo",
+     "Start-stop",
+     "Entrada USB"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "opcionais_parcial": true,
+  "fotos": 10,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Karyn M.",
+    "Gostaria de agradecer o excelente atendimento, toda a equipe e em especial da vendedora Camila … Parabéns pelo trabalho e empenho em tornar a compra do veículo um experiência tranquila e de qualidade."
+   ],
+   [
+    "Filipe F.",
+    "… Sem qualquer enganação. Compra transparente e confiável. Pode confiar sem medo."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ]
+  ],
+  "descricao": "Chevrolet Onix Plus 2022 LT 1.0 por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "Onix Plus LT 1.0 2022. R$ 59.900. Fotos e WhatsApp."
+ },
+ "c3-2014": {
+  "nome": "C3 2014",
+  "marca": "CITROËN",
+  "ano": "2013/2014",
+  "km": 153655,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Cinza",
+  "portas": 4,
+  "preco": 28900,
+  "fipe": 38760,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "Tendance 1.5 8V · flex · manual · 4 portas",
+  "selos": [
+   "Com passagem por leilão"
+  ],
+  "destaques": [
+   [
+    "Teto panorâmico",
+    "para-brisa que vai até o teto"
+   ],
+   [
+    "Ar digital",
+    "e direção elétrica"
+   ],
+   [
+    "Vidros e travas",
+    "elétricos"
+   ],
+   [
+    "Airbags e ABS",
+    "motorista e passageiro"
+   ],
+   [
+    "Rodas de liga leve",
+    "e computador de bordo"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado digital",
+     "Direção elétrica",
+     "Teto panorâmico",
+     "Volante com ajuste de altura",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Retrovisores elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro",
+     "Limpador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme"
+    ]
+   ],
+   [
+    "Tecnologia e externo",
+    [
+     "Computador de bordo",
+     "Rodas de liga leve",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "opcionais_parcial": true,
+  "fotos": 11,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este C3 está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Marcos F.",
+    "Já comprei e vendi 3 carros com a House Car. Fernando e Luela são pessoas muito sérias, corretas e competentes! Recomendo demais!"
+   ],
+   [
+    "Fatima C.",
+    "Sou cliente fiel da House car. Essa foi minha segunda compra e como sempre um atendimento impecável."
+   ],
+   [
+    "Carlos E.",
+    "Excelente loja para se comprar um veículo, bom atendimento, honestidade, consultoria muito boa. Eu particularmente, só compro com eles."
+   ]
+  ],
+  "faq_extra": [
+   [
+    "O que significa passagem por leilão?",
+    "Significa que o carro já foi vendido em leilão em algum momento, e isso fica registrado no histórico dele. É por isso que o preço fica abaixo da tabela FIPE. Algumas seguradoras e financeiras têm regras próprias para esse tipo de carro: confirmamos isso com você na simulação. Você pode vir ver o carro e trazer seu mecânico.",
+    "leilao",
+    "Tirar dúvida no WhatsApp"
+   ]
+  ],
+  "suf_extra": {
+   "leilao": "e tenho uma dúvida sobre a passagem por leilão"
+  },
+  "descricao": "Citroën C3 2014 Tendance 1.5 com teto panorâmico por R$ 28.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "Tendance 1.5, teto panorâmico. R$ 28.900. Fotos e WhatsApp."
+ },
+ "ka-2019": {
+  "nome": "Ka 2019",
+  "marca": "FORD",
+  "ano": "2019/2019",
+  "km": 210590,
+  "cambio": "Automático",
+  "combustivel": "Flex e GNV",
+  "cor": "Cinza",
+  "portas": 4,
+  "preco": 49900,
+  "fipe": 60503,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "Titanium 1.5 12V · flex e GNV · automático · 4 portas",
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
+  "destaques": [
+   [
+    "Câmbio automático",
+    "versão Titanium"
+   ],
+   [
+    "Kit gás",
+    "GNV instalado"
+   ],
+   [
+    "Bancos de couro",
+    "e chave presencial"
+   ],
+   [
+    "Câmera de ré",
+    "e sensor de estacionamento"
+   ],
+   [
+    "Piloto automático",
+    "e start-stop"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Ar quente",
+     "Bancos de couro",
+     "Volante com regulagem de altura",
+     "Banco do motorista com ajuste de altura",
+     "Banco traseiro bipartido",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Vidros elétricos traseiros",
+     "Retrovisores elétricos",
+     "Travas elétricas",
+     "Chave presencial",
+     "Alarme",
+     "Porta-malas elétrico",
+     "Limpador traseiro",
+     "Desembaçador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "ISOFIX",
+     "Encosto de cabeça traseiro",
+     "Sensor de estacionamento",
+     "Câmera de ré",
+     "Farol de milha",
+     "Farol de neblina",
+     "Assistente de partida em rampa"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Direção elétrica",
+     "Piloto automático",
+     "Start-stop",
+     "Computador de bordo",
+     "Multimídia",
+     "Entrada USB",
+     "Controle de som no volante"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Rodas de liga leve",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "opcionais_parcial": true,
+  "fotos": 9,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Ka está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Rodrigo T.",
+    "… tivemos a satisfação de comprar nosso tão sonhado carro nessa empresa. Fomos muito bem recebidos desde o primeiro momento até a conclusão da compra."
+   ],
+   [
+    "Colormarc",
+    "Fomos atendidos com muita atenção, clareza e profissionalismo pelo Sr. Fernando, que nos ofereceu uma verdadeira consultoria — indo além da venda … Transparência, comprometimento e um atendimento impecável!"
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "descricao": "Ford Ka 2019 Titanium 1.5 automático com kit gás por R$ 49.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "Titanium 1.5 automático com GNV. R$ 49.900. Fotos e WhatsApp."
+ }
+}

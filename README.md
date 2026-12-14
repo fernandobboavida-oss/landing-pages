@@ -34,3 +34,6 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 
 ## Padrão de vídeos (desde 14/12/2026)
 Toda página tem dois vídeos de carro: `externo.mp4` (por fora) e `interno.mp4` (por dentro), com capas `externo-capa.jpg` ("VEJA POR FORA") e `interno-capa.jpg` ("VEJA POR DENTRO") nas cores da loja, além do vídeo de apresentação com legenda.
+
+## Gerador de páginas (desde 14/12/2026)
+`python3 ferramentas/gerar.py <pasta>` monta a página a partir do modelo `city-2015/index.html` e dos dados em `ferramentas/carros.json`. Vídeos, laudo e FIPE são opcionais: o bloco sai quando o dado falta. Sem vídeo de apresentação, o topo mostra a primeira foto (`.foto-hero`).
