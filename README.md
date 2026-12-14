@@ -5,7 +5,7 @@ Páginas de cada carro que recebem o clique dos anúncios do Meta, publicadas em
 - Uma pasta por carro: `durango-2013/` → https://www.housecar.com.br/durango-2013/
 - `assets/rastreio.js`: pixel do Meta, Microsoft Clarity e aviso de cookies (os IDs ficam no topo do arquivo).
 - `privacidade/`: política de privacidade.
-- Link do anúncio: `https://www.housecar.com.br/<carro>/?utm_source=meta` (a mensagem do WhatsApp chega com "(ref meta)").
+- Link do anúncio: `https://www.housecar.com.br/<carro>/?utm_source=meta` (a mensagem do WhatsApp chega como "Olá! Vi o anúncio do <carro> ... #M"; pelo link do atendimento, "Olá! Vi a página do <carro> ... #A").
 
 Mantido pelo Claude a pedido do Fernando. Gestão das páginas: painel "Landing pages" no claude.ai.
 
