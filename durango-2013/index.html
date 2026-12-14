@@ -189,7 +189,7 @@ const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma n
 ["Preciso ter CNH para financiar?","A CNH ajuda na aprovação, mas não é obrigatória: dá para fazer a análise sem ter CNH ou com ela vencida. O financiamento também pode ser em nome de outra pessoa.","financiamento","Fazer simulação"],
 ["Vocês aceitam meu carro na troca?","Avaliamos seu carro aqui na loja, e o valor da troca é fechado nessa avaliação. Pelo WhatsApp você já manda os dados e fotos e marca o horário.","troca","Falar com a equipe"],
 ["O carro tem garantia?","Nossos carros são vendidos no estado, com preço abaixo do mercado. Revisão e manutenção ficam por conta do comprador. Se quiser, você pode trazer um mecânico de confiança para avaliar antes de fechar.","garantia","Falar com a equipe"],
-["A documentação está em dia?","A documentação e o IPVA estão pagos e o carro está licenciado. A transferência fica por conta do comprador.","doc","Falar com a equipe"],
+["A documentação está em dia?","Sim. Não vendemos carro com documentação pendente. Este Durango está com o IPVA pago e licenciado. A transferência fica por conta do comprador.","doc","Falar com a equipe"],
 ["Posso fazer test-drive?","Pode, sim. O test-drive é feito na visita à loja.","testdrive","Agendar um test-drive"],
 ["Preciso agendar a visita?","Recomendamos marcar o horário pelo WhatsApp para o carro e a equipe estarem prontos para você. Fora do horário da loja, só com agendamento.","visita","Agendar visita"]];
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
