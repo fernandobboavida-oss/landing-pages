@@ -168,7 +168,7 @@
 
 <script>
 {
-const CARRO={nome:"CR-V 2011",fotos:13};
+const CARRO={nome:"CR-V 2011",fotos:14};
 const WHATS="5521976254507";
 const qs=new URLSearchParams(location.search);
 const ref=(qs.get("utm_source")||qs.get("ref")||(location.hash||"").replace("#","")).replace(/[^a-z0-9-]/gi,"").slice(0,30);
@@ -197,7 +197,7 @@ const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma n
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
 
 const tr=document.getElementById("track");
-tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg" alt="CR-V 2011, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
+tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg?v=2" alt="CR-V 2011, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
 const go=d=>tr.scrollBy({left:d*(tr.clientWidth*.8),behavior:"smooth"});
 document.getElementById("prev").onclick=()=>go(-1);document.getElementById("next").onclick=()=>go(1);
 tr.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1);});
