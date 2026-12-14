@@ -108,3 +108,15 @@ footer a{display:inline-block;padding:8px 0}
 .hero .som{top:12px;bottom:auto}}
 .topo-m .spec{font-size:15px;color:var(--mut);margin:4px 0 0;font-weight:500}
 .local .mapa{margin-top:12px}
+/* Compra em 3 opções clicáveis */
+.compra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.compra .opc{display:flex;flex-direction:column;gap:4px;background:#fff;border:1.5px solid var(--wa);border-radius:10px;padding:12px;text-decoration:none;color:var(--strong);min-height:44px}
+.compra .opc b{color:var(--wa);font:700 16px "Roboto Condensed",Roboto,sans-serif;text-transform:uppercase}
+.compra .opc span{font-size:13px;color:var(--mut);line-height:1.3}
+.agil{margin:14px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:860px){
+.ficha .dup{display:none}
+.dest{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dest div{padding:10px;font-size:15px}
+.dest small{font-size:12px}
+.compra{gap:6px}.compra .opc{padding:10px 8px}.compra .opc b{font-size:14px}.compra .opc span{font-size:12px}}
