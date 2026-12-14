@@ -48,7 +48,7 @@ def gerar(p, c):
     s = troca(s, '<div class="nome">City 2015</div>', f'<div class="nome">{ESC(nome)}</div>')
     s = troca(s, '<h1>City 2015</h1>', f'<h1>{ESC(nome)}</h1>')
     spec = [c["ano"], f"{km} km", c["cambio"].lower(), c["combustivel"].lower()] + ([c["cor"].lower()] if c.get("cor") else [])
-    s = troca(s, "2015/2015 · 180.642 km · automático CVT · flex e GNV · preto fosco", ESC(" · ".join(spec)))
+    s = troca(s, "2015/2015 · 180.642 km · automático CVT · flex e GNV · preto fosco", ESC(" · ".join(spec).replace("gnv", "GNV").replace("cvt", "CVT")))
     fipe = (f'<div class="fipe">Tabela FIPE {c["fipe_mes"]}: <b>{brl(c["fipe"], True)}</b></div>' if c.get("fipe") else "")
     s = troca(s, '<div class="precoBox"><div class="preco">R$ 57.900</div><div class="fipe">Tabela FIPE dezembro 2026: <b>R$ 64.748,00</b></div></div>',
               f'<div class="precoBox"><div class="preco">{brl(c["preco"])}</div>{fipe}</div>', 2)
@@ -117,7 +117,7 @@ def gerar(p, c):
         b = s.index('","garantia"', a)
         s = s[:a] + ESC_JS(c["garantia_faq"]) + s[b:]
     if c.get("consorcio"):
-        nota = '<div class="fipe">Valor para assumir o consórcio. O comprador também assume as parcelas que faltam.</div>'
+        nota = '<div class="fipe">' + ESC(c.get("nota_preco") or "Valor para assumir o consórcio. O comprador também assume as parcelas que faltam.") + '</div>'
         s = s.replace(f'<div class="preco">{brl(c["preco"])}</div></div>', f'<div class="preco">{brl(c["preco"])}</div>{nota}</div>')
         s = entre(s, '<section class="band" style="padding-top:0">\n  <div class="wrap">\n    <h2>Como você quer comprar?</h2>', "</section>\n", "")
     if c.get("tipo") == "moto":

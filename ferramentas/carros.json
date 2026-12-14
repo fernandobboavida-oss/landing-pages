@@ -624,17 +624,67 @@
   "og": "Titanium 1.5 automático com GNV. R$ 49.900. Fotos e WhatsApp."
  },
  "civic-2011": {
-  "selos": [],
-  "opcionais": [],
-  "fotos": 1,
-  "doc": "",
+  "selos": [
+   "Com passagem por leilão"
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Bancos de couro",
+     "Direção hidráulica",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Porta-copos",
+     "Encosto de cabeça traseiro",
+     "Controle de som no volante"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Vidros elétricos traseiros",
+     "Retrovisores elétricos",
+     "Travas elétricas"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Entrada USB",
+     "Computador de bordo"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Rodas de liga leve",
+     "Farol de milha",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "fotos": 12,
+  "doc": "Este Civic está com o IPVA pago e licenciado.",
   "nome": "Civic 2011",
   "marca": "HONDA",
   "ano": "2010/2011",
   "km": 158361,
   "cambio": "Automático",
   "combustivel": "Flex e GNV",
-  "cor": null,
+  "cor": "Preto",
   "portas": 4,
   "preco": 47900,
   "fipe": 54372,
@@ -648,6 +698,14 @@
    [
     "Kit gás",
     "GNV instalado"
+   ],
+   [
+    "Bancos de couro",
+    "e multimídia"
+   ],
+   [
+    "Airbags e ABS",
+    "motorista e passageiro"
    ]
   ],
   "avaliacoes": [
@@ -665,20 +723,34 @@
    ]
   ],
   "descricao": "Honda Civic 2011 LXL 1.8 automático com GNV por R$ 47.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
-  "og": "LXL 1.8 automático com GNV. R$ 47.900. WhatsApp."
+  "og": "LXL 1.8 automático com GNV. R$ 47.900. WhatsApp.",
+  "faq_extra": [
+   [
+    "O que significa passagem por leilão?",
+    "Significa que o carro já foi vendido em leilão em algum momento, e isso fica registrado no histórico dele. É por isso que o preço fica abaixo da tabela FIPE. Este Civic também já teve sinistro, como informado no anúncio. Algumas seguradoras e financeiras têm regras próprias para esse tipo de carro: confirmamos isso com você na simulação. Você pode vir ver o carro e trazer seu mecânico.",
+    "leilao",
+    "Tirar dúvida no WhatsApp"
+   ]
+  ],
+  "suf_extra": {
+   "leilao": "e tenho uma dúvida sobre a passagem por leilão"
+  }
  },
  "crv-2015": {
-  "selos": [],
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
   "opcionais": [],
-  "fotos": 1,
-  "doc": "",
+  "fotos": 12,
+  "doc": "Este CR-V está com o IPVA pago e licenciado.",
   "nome": "CR-V 2015",
   "marca": "HONDA",
   "ano": "2015/2015",
   "km": 207206,
   "cambio": "Automático",
   "combustivel": "Flex",
-  "cor": null,
+  "cor": "Cinza",
   "portas": 4,
   "preco": 85900,
   "fipe": 88869,
@@ -692,6 +764,10 @@
    [
     "Câmbio automático",
     "motor 2.0 flex"
+   ],
+   [
+    "Manual e chave reserva",
+    "sem GNV"
    ]
   ],
   "avaliacoes": [
@@ -712,9 +788,11 @@
   "og": "EXL 2.0 4x4 automático. R$ 85.900. WhatsApp."
  },
  "versa-2018": {
-  "selos": [],
+  "selos": [
+   "Com passagem por leilão"
+  ],
   "opcionais": [],
-  "fotos": 1,
+  "fotos": 8,
   "doc": "",
   "nome": "Versa 2018",
   "marca": "NISSAN",
@@ -722,7 +800,7 @@
   "km": 191379,
   "cambio": "Automático CVT",
   "combustivel": "Flex e GNV",
-  "cor": null,
+  "cor": "Preto",
   "portas": 4,
   "preco": 44900,
   "fipe": 56825,
@@ -753,32 +831,92 @@
    ]
   ],
   "descricao": "Nissan Versa 2018 SV 1.6 automático com GNV por R$ 44.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
-  "og": "SV 1.6 automático com GNV. R$ 44.900. WhatsApp."
+  "og": "SV 1.6 automático com GNV. R$ 44.900. WhatsApp.",
+  "faq_extra": [
+   [
+    "O que significa passagem por leilão?",
+    "Significa que o carro já foi vendido em leilão em algum momento, e isso fica registrado no histórico dele. É por isso que o preço fica abaixo da tabela FIPE. Algumas seguradoras e financeiras têm regras próprias para esse tipo de carro: confirmamos isso com você na simulação. Você pode vir ver o carro e trazer seu mecânico.",
+    "leilao",
+    "Tirar dúvida no WhatsApp"
+   ]
+  ],
+  "suf_extra": {
+   "leilao": "e tenho uma dúvida sobre a passagem por leilão"
+  }
  },
  "logan-2021": {
-  "selos": [],
-  "opcionais": [],
-  "fotos": 1,
-  "doc": "",
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Computador de bordo",
+     "Entrada USB"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "fotos": 11,
+  "doc": "Este Logan está com o IPVA pago e licenciado.",
   "nome": "Logan 2021",
   "marca": "RENAULT",
   "ano": "2020/2021",
   "km": 131407,
   "cambio": "Manual",
   "combustivel": "Flex e GNV",
-  "cor": null,
+  "cor": "Prata",
   "portas": 4,
   "preco": 15500,
   "fipe": null,
   "versao_linha": "Life 1.0 12V SCe · flex e GNV · manual · 4 portas",
   "destaques": [
    [
-    "Motor 1.0 SCe",
-    "câmbio manual"
+    "Consórcio contemplado",
+    "entrada de R$ 15.500 + 37 × R$ 980"
    ],
    [
     "Kit gás",
     "GNV instalado"
+   ],
+   [
+    "Ar e direção elétrica",
+    "airbags e ABS"
+   ],
+   [
+    "Manual e chave reserva",
+    "sem leilão ou sinistro"
    ]
   ],
   "avaliacoes": [
@@ -795,45 +933,109 @@
     "Uma ótima experiência, atenção e transparência."
    ]
   ],
-  "descricao": "Renault Logan 2021 Life 1.0 com GNV com transferência de consórcio por R$ 15.500 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "descricao": "Renault Logan 2021 Life 1.0 com GNV, consórcio contemplado com entrada de R$ 15.500, na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
   "og": "Life 1.0 com GNV. R$ 15.500. WhatsApp.",
   "consorcio": true,
   "faq_extra": [
    [
     "Como funciona a transferência do consórcio?",
-    "Você paga R$ 15.500 para assumir o consórcio e continua pagando as parcelas que faltam, direto à administradora. A transferência depende da aprovação da administradora. Pelo WhatsApp passamos o valor e a quantidade de parcelas.",
+    "É um consórcio já contemplado: você paga R$ 15.500 de entrada e assume as 37 parcelas de R$ 980 que faltam, no total de R$ 51.760. A transferência depende da aprovação da administradora. O carro tem detalhes de pintura, que você confere pessoalmente na visita.",
     "consorcio",
-    "Saber as parcelas"
+    "Tirar dúvida no WhatsApp"
    ]
   ],
   "suf_extra": {
-   "consorcio": "e quero saber as parcelas do consórcio"
-  }
+   "consorcio": "e tenho uma dúvida sobre a transferência do consórcio"
+  },
+  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 37 parcelas de R$ 980 (total de R$ 51.760)."
  },
  "vitara-2020": {
-  "selos": [],
-  "opcionais": [],
-  "fotos": 1,
-  "doc": "",
+  "selos": [
+   "Único dono",
+   "Manual e chave reserva"
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Porta-copos",
+     "Encosto de cabeça traseiro",
+     "Controle de som no volante"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Vidros elétricos traseiros",
+     "Retrovisores elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro",
+     "Limpador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme",
+     "Sensor de estacionamento",
+     "Câmera de ré"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Entrada USB",
+     "Computador de bordo"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Rodas de liga leve",
+     "Farol de neblina",
+     "Farol de milha",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "fotos": 12,
+  "doc": "Este Vitara está com o IPVA pago e licenciado.",
   "nome": "Vitara 2020",
   "marca": "SUZUKI",
   "ano": "2019/2020",
   "km": 129243,
   "cambio": "Automático",
   "combustivel": "Gasolina",
-  "cor": null,
-  "portas": null,
+  "cor": "Cinza",
+  "portas": 4,
   "preco": 35000,
   "fipe": null,
   "versao_linha": "4ALL 1.6 16V · gasolina · automático",
   "destaques": [
    [
-    "Versão 4ALL",
-    "motor 1.6"
+    "Transferência de financiamento",
+    "entrada de R$ 35.000 + 44 × R$ 1.380"
    ],
    [
-    "Câmbio automático",
-    "gasolina"
+    "Versão 4ALL",
+    "motor 1.6, câmbio automático"
+   ],
+   [
+    "Multimídia",
+    "câmera de ré e sensor de estacionamento"
+   ],
+   [
+    "Único dono",
+    "manual e chave reserva"
    ]
   ],
   "avaliacoes": [
@@ -850,25 +1052,29 @@
     "Fui muito bem atendido pela Camila, que me deu total atenção no meu contato, me orientando em cada duvida que iria surgindo no atendimento."
    ]
   ],
-  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático com transferência de consórcio por R$ 35.000 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático, transferência de financiamento com entrada de R$ 35.000, na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
   "og": "4ALL 1.6 automático. R$ 35.000. WhatsApp.",
   "consorcio": true,
   "faq_extra": [
    [
-    "Como funciona a transferência do consórcio?",
-    "Você paga R$ 35.000 para assumir o consórcio e continua pagando as parcelas que faltam, direto à administradora. A transferência depende da aprovação da administradora. Pelo WhatsApp passamos o valor e a quantidade de parcelas.",
+    "Como funciona a transferência do financiamento?",
+    "Você paga R$ 35.000 de entrada e assume as 44 parcelas de R$ 1.380 que faltam no financiamento do Porto Bank, no total de R$ 95.720. A transferência depende da aprovação do banco.",
     "consorcio",
-    "Saber as parcelas"
+    "Tirar dúvida no WhatsApp"
    ]
   ],
   "suf_extra": {
-   "consorcio": "e quero saber as parcelas do consórcio"
-  }
+   "consorcio": "e tenho uma dúvida sobre a transferência do financiamento"
+  },
+  "nota_preco": "De entrada, para assumir o financiamento (Porto Bank), mais 44 parcelas de R$ 1.380 (total de R$ 95.720)."
  },
  "mt03-2025": {
-  "selos": [],
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão, sinistro ou recuperação"
+  ],
   "opcionais": [],
-  "fotos": 1,
+  "fotos": 5,
   "doc": "",
   "nome": "MT-03 2025",
   "marca": "YAMAHA",
@@ -876,7 +1082,7 @@
   "km": 2379,
   "cambio": "Manual",
   "combustivel": "Gasolina",
-  "cor": null,
+  "cor": "Preto",
   "portas": null,
   "preco": 28900,
   "fipe": null,
