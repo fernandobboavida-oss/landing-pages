@@ -106,3 +106,5 @@ footer a{display:inline-block;padding:8px 0}
 .ficha .marca,.ficha h1,.ficha .precoBox{display:none}
 .hero .vbox .vwrap{height:min(calc(100vw * 16 / 9),calc(100svh - 360px));min-height:300px}
 .hero .som{top:12px;bottom:auto}}
+.topo-m .spec{font-size:15px;color:var(--mut);margin:4px 0 0;font-weight:500}
+.local .mapa{margin-top:12px}
