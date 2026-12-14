@@ -84,6 +84,11 @@ def gerar(p, c):
     if not c.get("opcionais"):
         s = troca(s, '\n    <details class="ops-det"><summary id="ops-sum">Ver todos os opcionais</summary><div class="ops" id="ops"></div></details>', "")
     # laudo
+    if c.get("laudo"):
+        L = c["laudo"]
+        s = troca(s, 'alt="Primeira página do laudo cautelar do City 2015" width="480" height="678"', f'alt="Primeira página do laudo cautelar do {ESC(nome)}" width="{L["w"]}" height="{L["h"]}"')
+        a = s.index('<p style="margin:0 0 10px">Vistoria cautelar'); b = s.index("</p>", a) + 4
+        s = s[:a] + f'<p style="margin:0 0 10px">{L["texto"]}</p>' + s[b:]
     if not c.get("laudo"):
         s = entre(s, '<section class="band" style="padding-top:0">\n  <div class="wrap">\n    <div class="card laudo">', "</section>\n", "")
     # avaliações

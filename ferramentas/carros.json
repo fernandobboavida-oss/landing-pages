@@ -506,7 +506,7 @@
   "nome": "Ka 2019",
   "marca": "FORD",
   "ano": "2019/2019",
-  "km": 210590,
+  "km": 212945,
   "cambio": "Automático",
   "combustivel": "Flex e GNV",
   "cor": "Cinza",
@@ -518,7 +518,7 @@
   "selos": [
    "GNV no documento",
    "Manual e chave reserva",
-   "Sem passagem por leilão, sinistro ou recuperação"
+   "Sem passagem por leilão"
   ],
   "destaques": [
    [
@@ -624,7 +624,12 @@
   "descricao": "Ford Ka 2019 Titanium 1.5 automático com kit gás por R$ 49.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
   "og": "Titanium 1.5 automático com GNV. R$ 49.900. Fotos e WhatsApp.",
   "apresentacao": true,
-  "videos": true
+  "videos": true,
+  "laudo": {
+   "w": 480,
+   "h": 678,
+   "texto": "Vistoria cautelar feita pela 3ª Visão em 05/11/2026. Resultado: <b>aprovado com apontamento</b> (nota 90%). Todos os itens analisados, com fotos, estão no laudo."
+  }
  },
  "civic-2011": {
   "selos": [
