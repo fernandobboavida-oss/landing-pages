@@ -621,5 +621,267 @@
   ],
   "descricao": "Ford Ka 2019 Titanium 1.5 automático com kit gás por R$ 49.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
   "og": "Titanium 1.5 automático com GNV. R$ 49.900. Fotos e WhatsApp."
+ },
+ "civic-2011": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "Civic 2011",
+  "marca": "HONDA",
+  "ano": "2010/2011",
+  "km": 158361,
+  "cambio": "Automático",
+  "combustivel": "Flex e GNV",
+  "cor": null,
+  "portas": 4,
+  "preco": 47900,
+  "fipe": 54372,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "LXL 1.8 16V · flex e GNV · automático · 4 portas",
+  "destaques": [
+   [
+    "Câmbio automático",
+    "versão LXL 1.8"
+   ],
+   [
+    "Kit gás",
+    "GNV instalado"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Augusto C.",
+    "Ótimo atendimento, profissionais que entendem sua necessidade, transparência!!! Faça uma visita"
+   ],
+   [
+    "Roberta M.",
+    "Definitivamente a House é diferenciada, excelência no atendimento, nunca fui tão bem atendida."
+   ],
+   [
+    "Fabio P.",
+    "Veículos novos, preços justo e atendimento tranquilo sem aquela afobação de vendedor tentando te empurrar carro. Equipe nota 10 super recomendo."
+   ]
+  ],
+  "descricao": "Honda Civic 2011 LXL 1.8 automático com GNV por R$ 47.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "LXL 1.8 automático com GNV. R$ 47.900. WhatsApp."
+ },
+ "crv-2015": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "CR-V 2015",
+  "marca": "HONDA",
+  "ano": "2015/2015",
+  "km": 207206,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": null,
+  "portas": 4,
+  "preco": 85900,
+  "fipe": 88869,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "EXL 2.0 16V 4x4 · flex · automático · 4 portas",
+  "destaques": [
+   [
+    "Tração 4x4",
+    "versão EXL"
+   ],
+   [
+    "Câmbio automático",
+    "motor 2.0 flex"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Colormarc",
+    "Fomos atendidos com muita atenção, clareza e profissionalismo pelo Sr. Fernando, que nos ofereceu uma verdadeira consultoria — indo além da venda … Transparência, comprometimento e um atendimento impecável!"
+   ],
+   [
+    "Marcos F.",
+    "Já comprei e vendi 3 carros com a House Car. Fernando e Luela são pessoas muito sérias, corretas e competentes! Recomendo demais!"
+   ],
+   [
+    "Juli D.",
+    "Ótima loja! Seu Sérgio e o Igor foram nota 10. Recomendo."
+   ]
+  ],
+  "descricao": "Honda CR-V 2015 EXL 2.0 4x4 automático por R$ 85.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "EXL 2.0 4x4 automático. R$ 85.900. WhatsApp."
+ },
+ "versa-2018": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "Versa 2018",
+  "marca": "NISSAN",
+  "ano": "2017/2018",
+  "km": 191379,
+  "cambio": "Automático CVT",
+  "combustivel": "Flex e GNV",
+  "cor": null,
+  "portas": 4,
+  "preco": 44900,
+  "fipe": 56825,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "SV 1.6 16V · flex e GNV · automático Xtronic (CVT) · 4 portas",
+  "destaques": [
+   [
+    "Câmbio automático",
+    "Xtronic (CVT)"
+   ],
+   [
+    "Kit gás",
+    "GNV instalado"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "descricao": "Nissan Versa 2018 SV 1.6 automático com GNV por R$ 44.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "SV 1.6 automático com GNV. R$ 44.900. WhatsApp."
+ },
+ "logan-2021": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "Logan 2021",
+  "marca": "RENAULT",
+  "ano": "2020/2021",
+  "km": 131407,
+  "cambio": "Manual",
+  "combustivel": "Flex e GNV",
+  "cor": null,
+  "portas": 4,
+  "preco": 15500,
+  "fipe": null,
+  "versao_linha": "Life 1.0 12V SCe · flex e GNV · manual · 4 portas",
+  "destaques": [
+   [
+    "Motor 1.0 SCe",
+    "câmbio manual"
+   ],
+   [
+    "Kit gás",
+    "GNV instalado"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Fatima C.",
+    "Sou cliente fiel da House car. Essa foi minha segunda compra e como sempre um atendimento impecável."
+   ],
+   [
+    "Michael P.",
+    "Atendimento de excelência da consultora Camila, cumpriram tudo que foi acordado!"
+   ],
+   [
+    "Cinthia R.",
+    "Uma ótima experiência, atenção e transparência."
+   ]
+  ],
+  "descricao": "Renault Logan 2021 Life 1.0 com GNV por R$ 15.500 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "Life 1.0 com GNV. R$ 15.500. WhatsApp."
+ },
+ "vitara-2020": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "Vitara 2020",
+  "marca": "SUZUKI",
+  "ano": "2019/2020",
+  "km": 129243,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "cor": null,
+  "portas": null,
+  "preco": 35000,
+  "fipe": null,
+  "versao_linha": "4ALL 1.6 16V · gasolina · automático",
+  "destaques": [
+   [
+    "Versão 4ALL",
+    "motor 1.6"
+   ],
+   [
+    "Câmbio automático",
+    "gasolina"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Carlos E.",
+    "Excelente loja para se comprar um veículo, bom atendimento, honestidade, consultoria muito boa. Eu particularmente, só compro com eles."
+   ],
+   [
+    "Verônica R.",
+    "Comprei um Corolla 2012 na House Car, atendimento excelente e negociação transparente. Recomendo a todos!"
+   ],
+   [
+    "Junior F.",
+    "Fui muito bem atendido pela Camila, que me deu total atenção no meu contato, me orientando em cada duvida que iria surgindo no atendimento."
+   ]
+  ],
+  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático por R$ 35.000 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "4ALL 1.6 automático. R$ 35.000. WhatsApp."
+ },
+ "mt03-2025": {
+  "selos": [],
+  "opcionais": [],
+  "fotos": 1,
+  "doc": "",
+  "nome": "MT-03 2025",
+  "marca": "YAMAHA",
+  "ano": "2024/2025",
+  "km": 2379,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": null,
+  "portas": null,
+  "preco": 28900,
+  "fipe": null,
+  "tipo": "moto",
+  "versao_linha": "MT-03 ABS · gasolina · câmbio manual",
+  "destaques": [
+   [
+    "2.379 km",
+    "ano 2024/2025"
+   ],
+   [
+    "Freios ABS",
+    "versão ABS"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Filipe F.",
+    "… Sem qualquer enganação. Compra transparente e confiável. Pode confiar sem medo."
+   ],
+   [
+    "Fabio A.",
+    "Esse é o segundo veículo que adquiro nesta loja … super indico a House Car."
+   ],
+   [
+    "Rodrigo T.",
+    "… tivemos a satisfação de comprar nosso tão sonhado carro nessa empresa. Fomos muito bem recebidos desde o primeiro momento até a conclusão da compra."
+   ]
+  ],
+  "descricao": "Yamaha MT-03 ABS 2025 com 2.379 km por R$ 28.900 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "MT-03 ABS com 2.379 km. R$ 28.900. WhatsApp."
  }
 }

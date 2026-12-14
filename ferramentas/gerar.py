@@ -47,8 +47,8 @@ def gerar(p, c):
     s = troca(s, '<div class="marca">HONDA</div>', f'<div class="marca">{ESC(marca)}</div>', 2)
     s = troca(s, '<div class="nome">City 2015</div>', f'<div class="nome">{ESC(nome)}</div>')
     s = troca(s, '<h1>City 2015</h1>', f'<h1>{ESC(nome)}</h1>')
-    s = troca(s, "2015/2015 · 180.642 km · automático CVT · flex e GNV · preto fosco",
-              f'{c["ano"]} · {km} km · {ESC(c["cambio"].lower())} · {ESC(c["combustivel"].lower())} · {ESC(c["cor"].lower())}')
+    spec = [c["ano"], f"{km} km", c["cambio"].lower(), c["combustivel"].lower()] + ([c["cor"].lower()] if c.get("cor") else [])
+    s = troca(s, "2015/2015 · 180.642 km · automático CVT · flex e GNV · preto fosco", ESC(" · ".join(spec)))
     fipe = (f'<div class="fipe">Tabela FIPE {c["fipe_mes"]}: <b>{brl(c["fipe"], True)}</b></div>' if c.get("fipe") else "")
     s = troca(s, '<div class="precoBox"><div class="preco">R$ 57.900</div><div class="fipe">Tabela FIPE dezembro 2026: <b>R$ 64.748,00</b></div></div>',
               f'<div class="precoBox"><div class="preco">{brl(c["preco"])}</div>{fipe}</div>', 2)
@@ -60,8 +60,14 @@ def gerar(p, c):
     s = troca(s, "<span>180.642</span>", f"<span>{km}</span>")
     s = troca(s, "<b>Câmbio</b><span>Automático CVT</span>", f'<b>Câmbio</b><span>{ESC(c["cambio"])}</span>')
     s = troca(s, "<span>Flex e GNV</span>", f'<span>{ESC(c["combustivel"])}</span>')
-    s = troca(s, "<span>Preto fosco</span>", f'<span>{ESC(c["cor"])}</span>')
-    s = troca(s, "<b>Portas</b><span>4</span>", f'<b>Portas</b><span>{c["portas"]}</span>')
+    if c.get("cor"):
+        s = troca(s, "<span>Preto fosco</span>", f'<span>{ESC(c["cor"])}</span>')
+    else:
+        s = troca(s, "\n        <div><b>Cor</b><span>Preto fosco</span></div>", "")
+    if c.get("portas"):
+        s = troca(s, "<b>Portas</b><span>4</span>", f'<b>Portas</b><span>{c["portas"]}</span>')
+    else:
+        s = troca(s, "\n        <div><b>Portas</b><span>4</span></div>", "")
     # apresentação
     if not c.get("apresentacao"):
         s = entre(s, '<div class="vbox">', '<p class="vcap">Apresentação do carro, gravada na loja.</p>\n    </div>',
@@ -99,13 +105,18 @@ def gerar(p, c):
     if not ops:
         s = troca(s, 'document.getElementById("ops-sum").textContent="Ver todos os "+ops.reduce((n,[,l])=>n+l.length,0)+" opcionais";\n', "")
         s = re.sub(r'document\.getElementById\("ops"\)\.innerHTML=.*\n', "", s)
-    s = troca(s, "Este City está com o IPVA pago e licenciado.", ESC_JS(c["doc"]))
+    s = troca(s, "Este City está com o IPVA pago e licenciado. " , (ESC_JS(c["doc"]) + " ") if c.get("doc") else "")
     if c.get("faq_extra"):
         extra = "".join(json.dumps(x, ensure_ascii=False) + ",\n" for x in c["faq_extra"])
         s = troca(s, '["A documentação está em dia?"', extra + '["A documentação está em dia?"')
         sufs = "".join(f",{k}:{json.dumps(v, ensure_ascii=False)}" for k, v in c.get("suf_extra", {}).items())
         s = troca(s, 'doc:"e tenho uma dúvida sobre a documentação"}', 'doc:"e tenho uma dúvida sobre a documentação"' + sufs + "}")
     s = troca(s, 'alt="City 2015, foto ${i+1}"', f'alt="{ESC(nome)}, foto ${{i+1}}"')
+    if c.get("tipo") == "moto":
+        for a, b in [("O que o carro tem", "O que a moto tem"), ("O carro ainda está disponível?", "A moto ainda está disponível?"),
+                     ("O carro tem garantia?", "A moto tem garantia?"), ("Nossos carros são vendidos", "Nossos veículos são vendidos"),
+                     ("Não vendemos carro com", "Não vendemos veículo com")]:
+            s = s.replace(a, b)
     assert "City" not in s and "57.900" not in s and "64.748" not in s, [l for l in s.split("\n") if "City" in l][:3]
     open(os.path.join(RAIZ, p, "index.html"), "w", encoding="utf-8").write(s)
 
