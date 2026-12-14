@@ -244,7 +244,9 @@
   ],
   "descricao": "Chevrolet Onix Plus 2024 LT 1.0 Turbo automático, único dono, por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
   "og": "LT 1.0 Turbo automático, único dono. R$ 74.900. Fotos e WhatsApp.",
-  "garantia_faq": "Sim. Este Onix ainda está na garantia de fábrica da Chevrolet, no prazo e nas condições do fabricante. Pelo WhatsApp a gente explica o que ela cobre."
+  "garantia_faq": "Sim. Este Onix ainda está na garantia de fábrica da Chevrolet, no prazo e nas condições do fabricante. Pelo WhatsApp a gente explica o que ela cobre.",
+  "apresentacao": true,
+  "videos": true
  },
  "onix-2018": {
   "nome": "Onix 2018",
