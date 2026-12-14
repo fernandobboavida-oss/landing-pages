@@ -133,3 +133,4 @@ footer a{display:inline-block;padding:8px 0}
 .aval blockquote{margin:0 0 10px;font-size:15px;line-height:1.45;color:var(--strong)}
 .aval figcaption{font-size:13px;color:var(--mut)}
 @media(max-width:860px){.aval{grid-template-columns:minmax(0,1fr);gap:10px}.aval figure{padding:14px 16px}}
+.nota.mini{margin:8px 0 8px;font-size:14px;gap:4px}.nota.mini b{font-size:15px;font-weight:800;color:#ec8c30}.nota.mini span{color:var(--mut);text-decoration:underline}
