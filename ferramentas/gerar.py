@@ -112,6 +112,14 @@ def gerar(p, c):
         sufs = "".join(f",{k}:{json.dumps(v, ensure_ascii=False)}" for k, v in c.get("suf_extra", {}).items())
         s = troca(s, 'doc:"e tenho uma dúvida sobre a documentação"}', 'doc:"e tenho uma dúvida sobre a documentação"' + sufs + "}")
     s = troca(s, 'alt="City 2015, foto ${i+1}"', f'alt="{ESC(nome)}, foto ${{i+1}}"')
+    if c.get("garantia_faq"):
+        a = s.index('["O carro tem garantia?","') + len('["O carro tem garantia?","')
+        b = s.index('","garantia"', a)
+        s = s[:a] + ESC_JS(c["garantia_faq"]) + s[b:]
+    if c.get("consorcio"):
+        nota = '<div class="fipe">Valor para assumir o consórcio. O comprador também assume as parcelas que faltam.</div>'
+        s = s.replace(f'<div class="preco">{brl(c["preco"])}</div></div>', f'<div class="preco">{brl(c["preco"])}</div>{nota}</div>')
+        s = entre(s, '<section class="band" style="padding-top:0">\n  <div class="wrap">\n    <h2>Como você quer comprar?</h2>', "</section>\n", "")
     if c.get("tipo") == "moto":
         for a, b in [("O que o carro tem", "O que a moto tem"), ("O carro ainda está disponível?", "A moto ainda está disponível?"),
                      ("O carro tem garantia?", "A moto tem garantia?"), ("Nossos carros são vendidos", "Nossos veículos são vendidos"),

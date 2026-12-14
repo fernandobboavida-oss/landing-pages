@@ -71,8 +71,8 @@
   "fipe": null,
   "versao_linha": "Sedan Plus LT 1.0 Turbo 12V · flex · automático · 4 portas",
   "selos": [
+   "Garantia de fábrica",
    "Único dono",
-   "Manual e chave reserva",
    "Sem passagem por leilão, sinistro ou recuperação"
   ],
   "destaques": [
@@ -173,7 +173,8 @@
    ]
   ],
   "descricao": "Chevrolet Onix Plus 2024 LT 1.0 Turbo automático, único dono, por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
-  "og": "LT 1.0 Turbo automático, único dono. R$ 74.900. Fotos e WhatsApp."
+  "og": "LT 1.0 Turbo automático, único dono. R$ 74.900. Fotos e WhatsApp.",
+  "garantia_faq": "Sim. Este Onix ainda está na garantia de fábrica da Chevrolet, no prazo e nas condições do fabricante. Pelo WhatsApp a gente explica o que ela cobre."
  },
  "onix-2018": {
   "nome": "Onix 2018",
@@ -794,8 +795,20 @@
     "Uma ótima experiência, atenção e transparência."
    ]
   ],
-  "descricao": "Renault Logan 2021 Life 1.0 com GNV por R$ 15.500 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
-  "og": "Life 1.0 com GNV. R$ 15.500. WhatsApp."
+  "descricao": "Renault Logan 2021 Life 1.0 com GNV com transferência de consórcio por R$ 15.500 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "Life 1.0 com GNV. R$ 15.500. WhatsApp.",
+  "consorcio": true,
+  "faq_extra": [
+   [
+    "Como funciona a transferência do consórcio?",
+    "Você paga R$ 15.500 para assumir o consórcio e continua pagando as parcelas que faltam, direto à administradora. A transferência depende da aprovação da administradora. Pelo WhatsApp passamos o valor e a quantidade de parcelas.",
+    "consorcio",
+    "Saber as parcelas"
+   ]
+  ],
+  "suf_extra": {
+   "consorcio": "e quero saber as parcelas do consórcio"
+  }
  },
  "vitara-2020": {
   "selos": [],
@@ -837,8 +850,20 @@
     "Fui muito bem atendido pela Camila, que me deu total atenção no meu contato, me orientando em cada duvida que iria surgindo no atendimento."
    ]
   ],
-  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático por R$ 35.000 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
-  "og": "4ALL 1.6 automático. R$ 35.000. WhatsApp."
+  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático com transferência de consórcio por R$ 35.000 na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "og": "4ALL 1.6 automático. R$ 35.000. WhatsApp.",
+  "consorcio": true,
+  "faq_extra": [
+   [
+    "Como funciona a transferência do consórcio?",
+    "Você paga R$ 35.000 para assumir o consórcio e continua pagando as parcelas que faltam, direto à administradora. A transferência depende da aprovação da administradora. Pelo WhatsApp passamos o valor e a quantidade de parcelas.",
+    "consorcio",
+    "Saber as parcelas"
+   ]
+  ],
+  "suf_extra": {
+   "consorcio": "e quero saber as parcelas do consórcio"
+  }
  },
  "mt03-2025": {
   "selos": [],
