@@ -123,3 +123,13 @@ footer a{display:inline-block;padding:8px 0}
 .confia{margin:12px 0 0;font-size:14px;line-height:1.4;color:var(--strong);border-left:4px solid #ec8c30;padding:2px 0 2px 10px}
 .topo-m .selos{margin:0 0 12px}
 @media(max-width:860px){.ficha.m-oculta{display:none}}
+/* Avaliações do Google */
+.aval-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:14px}
+.aval-top h2{margin:0}
+.nota{display:inline-flex;align-items:baseline;gap:6px;text-decoration:none;color:var(--strong);font-size:15px}
+.nota b{font-size:26px;font-weight:900}.nota .est{color:#ec8c30;letter-spacing:1px}.nota span:last-child{color:var(--mut);text-decoration:underline}
+.aval{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.aval figure{margin:0;border-top:4px solid #ec8c30}
+.aval blockquote{margin:0 0 10px;font-size:15px;line-height:1.45;color:var(--strong)}
+.aval figcaption{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.aval{grid-template-columns:minmax(0,1fr);gap:10px}.aval figure{padding:14px 16px}}

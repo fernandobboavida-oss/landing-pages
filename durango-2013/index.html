@@ -10,12 +10,12 @@
 <meta property="og:title" content="Dodge Durango 2013 | House Iguaçu Car">
 <meta property="og:description" content="7 lugares, V6 3.6 4x4 automático. R$ 69.900. Fotos, vídeos e WhatsApp.">
 <meta property="og:image" content="https://www.housecar.com.br/durango-2013/site1.jpg">
-<script src="/assets/rastreio.js?v=225eaa9" defer></script>
-<script src="/assets/autoplay.js?v=225eaa9" defer></script>
-<script src="/assets/galeria.js?v=225eaa9" defer></script>
+<script src="/assets/rastreio.js?v=79170ed" defer></script>
+<script src="/assets/autoplay.js?v=79170ed" defer></script>
+<script src="/assets/galeria.js?v=79170ed" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/landing.css?v=225eaa9">
+<link rel="stylesheet" href="/assets/landing.css?v=79170ed">
 </head>
 <body data-carro="Durango 2013">
 
@@ -118,6 +118,21 @@
   </div>
 </section>
 
+<section class="band" style="padding-top:0" id="avaliacoes">
+  <div class="wrap">
+    <div class="aval-top">
+      <h2>O que dizem nossos clientes</h2>
+      <a class="nota" href="https://www.google.com/maps/place/House+Igua%C3%A7u+Car+%E2%80%93+Carros+Seminovos+em+Nova+Igua%C3%A7u/@-22.7655052,-43.4312077,17z/data=!4m8!3m7!1s0x9966f67a8aea61:0x65082b19c517ff15!8m2!3d-22.7655052!4d-43.4312077!9m1!1b1" target="_blank" rel="noopener" data-google><b>4,9</b> <span class="est" aria-hidden="true">★★★★★</span> <span>100 avaliações no Google</span></a>
+    </div>
+    <div class="aval">
+      <figure class="card"><blockquote>“… Sem qualquer enganação. Compra transparente e confiável. Pode confiar sem medo.”</blockquote><figcaption>Filipe F. · Avaliação no Google</figcaption></figure>
+      <figure class="card"><blockquote>“Já comprei e vendi 3 carros com a House Car. Fernando e Luela são pessoas muito sérias, corretas e competentes! Recomendo demais!”</blockquote><figcaption>Marcos F. · Avaliação no Google</figcaption></figure>
+      <figure class="card"><blockquote>“… tivemos a satisfação de comprar nosso tão sonhado carro nessa empresa. Fomos muito bem recebidos desde o primeiro momento até a conclusão da compra.”</blockquote><figcaption>Rodrigo T. · Avaliação no Google</figcaption></figure>
+    </div>
+    <a class="btn sm ghost" href="https://www.google.com/maps/place/House+Igua%C3%A7u+Car+%E2%80%93+Carros+Seminovos+em+Nova+Igua%C3%A7u/@-22.7655052,-43.4312077,17z/data=!4m8!3m7!1s0x9966f67a8aea61:0x65082b19c517ff15!8m2!3d-22.7655052!4d-43.4312077!9m1!1b1" target="_blank" rel="noopener" data-google>Ver todas as avaliações no Google</a>
+  </div>
+</section>
+
 <section class="band" style="padding-top:0">
   <div class="wrap">
     <div class="card faq">
@@ -187,6 +202,7 @@ tr.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="Arro
 
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS}?text=${encodeURIComponent(msg(a.dataset.wa))}`;a.target="_blank";a.rel="noopener";});
 document.querySelectorAll("[data-wa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("Contact",{botao:a.dataset.wa});}catch(e){}}));
+document.querySelectorAll("[data-google]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerAvaliacoes");}catch(e){}}));
 document.querySelectorAll("[data-mapa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerMapa");}catch(e){}}));
 document.querySelectorAll("[data-laudo]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerCautelar");}catch(e){}}));
 document.querySelectorAll("video").forEach(vd=>{let ok=false;const fire=()=>{if(ok||vd.muted)return;ok=true;try{window.lpTrack&&lpTrack("VideoPlay",{video:(vd.getAttribute("src")||"").replace(".mp4","")});}catch(e){}};vd.addEventListener("play",fire);vd.addEventListener("volumechange",()=>{if(!vd.paused)fire();});});
