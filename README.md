@@ -31,3 +31,6 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 - Para cada página nova, acrescentar no objeto `LP` a linha `"<código do veículo no Auto Certo>":"<pasta>"`.
 - O link usa `?utm_source=atendimento` (decisão do Fernando): pixel desligado e mensagem "(ref atendimento)".
 - Clarity do site da loja: projeto "Site House Car" (zr42wiiiza), separado do projeto das landing pages.
+
+## Padrão de vídeos (desde 14/12/2026)
+Toda página tem dois vídeos de carro: `externo.mp4` (por fora) e `interno.mp4` (por dentro), com capas `externo-capa.jpg` ("VEJA POR FORA") e `interno-capa.jpg` ("VEJA POR DENTRO") nas cores da loja, além do vídeo de apresentação com legenda.
