@@ -153,8 +153,8 @@ const cod={meta:"M",atendimento:"A",site:"S"}[ref.toLowerCase()]||ref;
 const msg=k=>(ref.toLowerCase()==="meta"?`Olá! Vi o anúncio do ${CARRO.nome} ${suf[k]||suf.principal}.`:`Olá! Vi a página do ${CARRO.nome} ${suf[k]||suf.principal}.`)+(cod?` #${cod}`:"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-const ops=[["Conforto", ["Ar-condicionado digital", "Direção elétrica", "Teto panorâmico", "Volante com ajuste de altura", "Banco traseiro bipartido", "Encosto de cabeça traseiro", "Porta-copos"]], ["Vidros e travas", ["Vidros elétricos", "Retrovisores elétricos", "Travas elétricas", "Desembaçador traseiro", "Limpador traseiro"]], ["Segurança", ["Airbag motorista", "Airbag passageiro", "Freios ABS", "Alarme"]], ["Tecnologia e externo", ["Computador de bordo", "Rodas de liga leve", "Para-choques na cor do veículo"]]];
-document.getElementById("ops-sum").textContent="Ver os principais opcionais";
+const ops=[["Conforto", ["Direção elétrica", "Ar-condicionado digital", "Porta-copos", "Teto panorâmico", "Volante com regulagem de altura", "Encosto de cabeça traseiro", "Banco traseiro bipartido"]], ["Vidros e travas", ["Retrovisores elétricos", "Vidros elétricos", "Desembaçador traseiro", "Travas elétricas", "Limpador traseiro", "Vidros elétricos traseiros"]], ["Segurança", ["Alarme", "Freios ABS", "Airbag motorista", "Airbag passageiro"]], ["Tecnologia", ["Computador de bordo"]], ["Externo", ["Rodas de liga leve", "Para-choques na cor do veículo"]]];
+document.getElementById("ops-sum").textContent="Ver todos os "+ops.reduce((n,[,l])=>n+l.length,0)+" opcionais";
 document.getElementById("ops").innerHTML=ops.map(([t,l])=>`<div><h3>${esc(t)}</h3><ul>${l.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
 
 const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma na hora se o ${CARRO.nome} continua disponível.`,"disp","Perguntar no WhatsApp"],

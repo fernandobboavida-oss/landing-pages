@@ -153,8 +153,8 @@ const cod={meta:"M",atendimento:"A",site:"S"}[ref.toLowerCase()]||ref;
 const msg=k=>(ref.toLowerCase()==="meta"?`Olá! Vi o anúncio do ${CARRO.nome} ${suf[k]||suf.principal}.`:`Olá! Vi a página do ${CARRO.nome} ${suf[k]||suf.principal}.`)+(cod?` #${cod}`:"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-const ops=[["Conforto", ["Ar-condicionado", "Direção hidráulica", "Volante com regulagem de altura", "Banco traseiro bipartido", "Encosto de cabeça traseiro"]], ["Vidros e travas", ["Vidros elétricos", "Travas elétricas", "Desembaçador traseiro", "Limpador traseiro"]], ["Segurança", ["Airbag motorista", "Airbag passageiro", "Freios ABS", "Alarme"]], ["Tecnologia", ["Multimídia", "Bluetooth", "Entrada USB", "Controle de som no volante", "Computador de bordo", "Câmera de ré"]], ["Externo", ["Rodas de liga leve", "Farol de milha", "Para-choques na cor do veículo"]]];
-document.getElementById("ops-sum").textContent="Ver os principais opcionais";
+const ops=[["Conforto", ["Ar-condicionado", "Direção hidráulica", "Controle de som no volante", "Volante com regulagem de altura", "Encosto de cabeça traseiro", "Banco traseiro bipartido"]], ["Vidros e travas", ["Vidros elétricos", "Desembaçador traseiro", "Travas elétricas", "Limpador traseiro"]], ["Segurança", ["Alarme", "Freios ABS", "Airbag motorista", "Airbag passageiro", "Câmera de ré"]], ["Tecnologia", ["Multimídia", "Computador de bordo", "Bluetooth", "Entrada USB"]], ["Externo", ["Rodas de liga leve", "Para-choques na cor do veículo", "Farol de milha"]]];
+document.getElementById("ops-sum").textContent="Ver todos os "+ops.reduce((n,[,l])=>n+l.length,0)+" opcionais";
 document.getElementById("ops").innerHTML=ops.map(([t,l])=>`<div><h3>${esc(t)}</h3><ul>${l.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
 
 const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma na hora se o ${CARRO.nome} continua disponível.`,"disp","Perguntar no WhatsApp"],

@@ -22,23 +22,94 @@
     "câmbio automático"
    ],
    [
-    "Documentação em dia",
-    "sem restrições"
+    "Bancos de couro",
+    "e chave presencial"
    ],
    [
-    "Multimídia original",
-    "do carro"
+    "Multimídia",
+    "Apple CarPlay e câmera de ré"
    ],
    [
-    "Controle de estabilidade",
-    "e de tração"
+    "Airbags",
+    "frontais, laterais e de cortina"
    ],
    [
     "Pintura original",
     "e 4 pneus novos"
    ]
   ],
-  "opcionais": [],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Bancos de couro",
+     "Direção elétrica",
+     "Porta-copos",
+     "Controle de som no volante",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Encosto de cabeça traseiro",
+     "Banco traseiro bipartido"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Retrovisores elétricos",
+     "Vidros elétricos",
+     "Desembaçador traseiro",
+     "Travas elétricas",
+     "Vidros elétricos traseiros",
+     "Chave presencial",
+     "Retrovisor fotocrômico",
+     "Porta-malas elétrico"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Alarme",
+     "Freios ABS",
+     "Sensor de estacionamento",
+     "Airbag de cortina",
+     "Airbags laterais",
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Controle de estabilidade",
+     "Controle de tração",
+     "Câmera de ré",
+     "ISOFIX",
+     "Assistente de partida em rampa",
+     "Controle de descida (HDC)"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Apple CarPlay",
+     "Computador de bordo",
+     "Piloto automático",
+     "Sensor de chuva",
+     "Controle de velocidade",
+     "Bluetooth",
+     "Entrada USB",
+     "Acendimento automático dos faróis",
+     "Start-stop"
+    ]
+   ],
+   [
+    "Externo",
+    [
+     "Farol de neblina",
+     "Rodas de liga leve",
+     "Para-choques na cor do veículo",
+     "Farol de milha",
+     "Luz de condução diurna (DRL)"
+    ]
+   ]
+  ],
   "fotos": 13,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este Cruze está com o IPVA pago e licenciado.",
   "avaliacoes": [
@@ -103,32 +174,35 @@
     [
      "Ar-condicionado",
      "Direção elétrica",
-     "Volante com regulagem de altura",
-     "Banco do motorista com ajuste de altura",
-     "Banco traseiro bipartido",
-     "Encosto de cabeça traseiro",
      "Porta-copos",
-     "Insufilm"
+     "Controle de som no volante",
+     "Insufilm",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Encosto de cabeça traseiro",
+     "Banco traseiro bipartido"
     ]
    ],
    [
     "Vidros e travas",
     [
-     "Vidros elétricos",
-     "Vidros elétricos traseiros",
      "Retrovisores elétricos",
+     "Vidros elétricos",
+     "Desembaçador traseiro",
      "Travas elétricas",
-     "Desembaçador traseiro"
+     "Vidros elétricos traseiros"
     ]
    ],
    [
     "Segurança",
     [
+     "Alarme",
+     "Freios ABS",
+     "Sensor de estacionamento",
      "Airbag motorista",
      "Airbag passageiro",
-     "Freios ABS",
+     "Câmera de ré",
      "ISOFIX",
-     "Alarme",
      "Assistente de partida em rampa"
     ]
    ],
@@ -137,25 +211,21 @@
     [
      "Multimídia",
      "Apple CarPlay",
-     "Bluetooth",
-     "Entrada USB",
-     "Controle de som no volante",
      "Computador de bordo",
      "Controle de velocidade",
-     "Câmera de ré",
-     "Sensor de estacionamento"
+     "Bluetooth",
+     "Entrada USB"
     ]
    ],
    [
     "Externo",
     [
      "Rodas de liga leve",
-     "Farol de milha",
-     "Para-choques na cor do veículo"
+     "Para-choques na cor do veículo",
+     "Farol de milha"
     ]
    ]
   ],
-  "opcionais_parcial": true,
   "fotos": 10,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
   "avaliacoes": [
@@ -221,50 +291,49 @@
     [
      "Ar-condicionado",
      "Direção hidráulica",
+     "Controle de som no volante",
      "Volante com regulagem de altura",
-     "Banco traseiro bipartido",
-     "Encosto de cabeça traseiro"
+     "Encosto de cabeça traseiro",
+     "Banco traseiro bipartido"
     ]
    ],
    [
     "Vidros e travas",
     [
      "Vidros elétricos",
-     "Travas elétricas",
      "Desembaçador traseiro",
+     "Travas elétricas",
      "Limpador traseiro"
     ]
    ],
    [
     "Segurança",
     [
+     "Alarme",
+     "Freios ABS",
      "Airbag motorista",
      "Airbag passageiro",
-     "Freios ABS",
-     "Alarme"
+     "Câmera de ré"
     ]
    ],
    [
     "Tecnologia",
     [
      "Multimídia",
-     "Bluetooth",
-     "Entrada USB",
-     "Controle de som no volante",
      "Computador de bordo",
-     "Câmera de ré"
+     "Bluetooth",
+     "Entrada USB"
     ]
    ],
    [
     "Externo",
     [
      "Rodas de liga leve",
-     "Farol de milha",
-     "Para-choques na cor do veículo"
+     "Para-choques na cor do veículo",
+     "Farol de milha"
     ]
    ]
   ],
-  "opcionais_parcial": true,
   "fotos": 10,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
   "avaliacoes": [
@@ -328,26 +397,30 @@
     [
      "Ar-condicionado",
      "Direção elétrica",
-     "Banco traseiro bipartido",
+     "Porta-copos",
+     "Controle de som no volante",
+     "Volante com regulagem de altura",
      "Encosto de cabeça traseiro",
-     "Porta-copos"
+     "Banco traseiro bipartido"
     ]
    ],
    [
     "Vidros e travas",
     [
-     "Vidros elétricos",
      "Retrovisores elétricos",
-     "Travas elétricas"
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Chave presencial"
     ]
    ],
    [
     "Segurança",
     [
+     "Alarme",
+     "Freios ABS",
      "Airbag motorista",
      "Airbag passageiro",
-     "Freios ABS",
-     "Alarme",
+     "Câmera de ré",
      "Assistente de partida em rampa"
     ]
    ],
@@ -356,13 +429,10 @@
     [
      "Multimídia",
      "Apple CarPlay",
-     "Câmera de ré",
-     "Controle de som no volante",
-     "Controle de velocidade",
-     "Chave presencial",
      "Computador de bordo",
-     "Start-stop",
-     "Entrada USB"
+     "Controle de velocidade",
+     "Entrada USB",
+     "Start-stop"
     ]
    ],
    [
@@ -372,7 +442,6 @@
     ]
    ]
   ],
-  "opcionais_parcial": true,
   "fotos": 10,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este Onix está com o IPVA pago e licenciado.",
   "avaliacoes": [
@@ -434,44 +503,49 @@
    [
     "Conforto",
     [
-     "Ar-condicionado digital",
      "Direção elétrica",
+     "Ar-condicionado digital",
+     "Porta-copos",
      "Teto panorâmico",
-     "Volante com ajuste de altura",
-     "Banco traseiro bipartido",
+     "Volante com regulagem de altura",
      "Encosto de cabeça traseiro",
-     "Porta-copos"
+     "Banco traseiro bipartido"
     ]
    ],
    [
     "Vidros e travas",
     [
-     "Vidros elétricos",
      "Retrovisores elétricos",
-     "Travas elétricas",
+     "Vidros elétricos",
      "Desembaçador traseiro",
-     "Limpador traseiro"
+     "Travas elétricas",
+     "Limpador traseiro",
+     "Vidros elétricos traseiros"
     ]
    ],
    [
     "Segurança",
     [
-     "Airbag motorista",
-     "Airbag passageiro",
+     "Alarme",
      "Freios ABS",
-     "Alarme"
+     "Airbag motorista",
+     "Airbag passageiro"
     ]
    ],
    [
-    "Tecnologia e externo",
+    "Tecnologia",
     [
-     "Computador de bordo",
+     "Computador de bordo"
+    ]
+   ],
+   [
+    "Externo",
+    [
      "Rodas de liga leve",
      "Para-choques na cor do veículo"
     ]
    ]
   ],
-  "opcionais_parcial": true,
   "fotos": 11,
   "doc": "Sim. Não vendemos carro com documentação pendente. Este C3 está com o IPVA pago e licenciado.",
   "avaliacoes": [
