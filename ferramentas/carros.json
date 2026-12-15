@@ -724,6 +724,7 @@
  },
  "civic-2011": {
   "selos": [
+   "GNV no documento",
    "Com passagem por leilão"
   ],
   "opcionais": [
@@ -780,7 +781,7 @@
   "nome": "Civic 2011",
   "marca": "HONDA",
   "ano": "2010/2011",
-  "km": 158361,
+  "km": 158378,
   "cambio": "Automático",
   "combustivel": "Flex e GNV",
   "cor": "Preto",
@@ -796,7 +797,7 @@
    ],
    [
     "Kit gás",
-    "GNV instalado"
+    "GNV no documento"
    ],
    [
     "Bancos de couro",
@@ -805,6 +806,14 @@
    [
     "Airbags e ABS",
     "motorista e passageiro"
+   ],
+   [
+    "Ar-condicionado",
+    "e computador de bordo"
+   ],
+   [
+    "Laudo com fotos",
+    "de todos os reparos"
    ]
   ],
   "avaliacoes": [
@@ -833,7 +842,9 @@
   ],
   "suf_extra": {
    "leilao": "e tenho uma dúvida sobre a passagem por leilão"
-  }
+  },
+  "apresentacao": true,
+  "videos": true
  },
  "crv-2015": {
   "selos": [
