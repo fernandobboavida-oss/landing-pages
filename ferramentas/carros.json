@@ -139,7 +139,7 @@
   "cor": "Preto",
   "portas": 4,
   "preco": 74900,
-  "fipe": null,
+  "fipe": 79684,
   "versao_linha": "Sedan Plus LT 1.0 Turbo 12V · flex · automático · 4 portas",
   "selos": [
    "Garantia de fábrica",
@@ -251,7 +251,8 @@
    "w": 480,
    "h": 678,
    "texto": "Vistoria cautelar feita pela Super Visão em 11/12/2026. Resultado: <b>aprovado</b>, com a estrutura sem avarias aparentes. Todos os itens analisados, com fotos, estão no laudo."
-  }
+  },
+  "fipe_mes": "dezembro 2026"
  },
  "onix-2018": {
   "nome": "Onix 2018",
