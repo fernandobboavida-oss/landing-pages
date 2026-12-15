@@ -844,7 +844,12 @@
    "leilao": "e tenho uma dúvida sobre a passagem por leilão"
   },
   "apresentacao": true,
-  "videos": true
+  "videos": true,
+  "laudo": {
+   "w": 480,
+   "h": 678,
+   "texto": "Vistoria cautelar feita pela 3ª Visão em 01/07/2026. Resultado: <b>aprovado com apontamento</b>. O carro tem passagem por leilão e sinistro, com reparos na estrutura dianteira e traseira, todos com fotos no laudo. Venha ver e traga seu mecânico."
+  }
  },
  "crv-2015": {
   "selos": [
