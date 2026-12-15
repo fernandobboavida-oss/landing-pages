@@ -258,7 +258,7 @@
   "nome": "Onix 2018",
   "marca": "CHEVROLET",
   "ano": "2017/2018",
-  "km": 27927,
+  "km": 27928,
   "cambio": "Manual",
   "combustivel": "Flex",
   "cor": "Prata",
@@ -359,7 +359,9 @@
    ]
   ],
   "descricao": "Chevrolet Onix 2018 LT 1.4 com 27.927 km, único dono, por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
-  "og": "LT 1.4 com 27.927 km, único dono. R$ 59.900. Fotos e WhatsApp."
+  "og": "LT 1.4 com 27.927 km, único dono. R$ 59.900. Fotos e WhatsApp.",
+  "apresentacao": true,
+  "videos": true
  },
  "onix-2022": {
   "nome": "Onix Plus 2022",
