@@ -130,6 +130,12 @@ def gerar(p, c):
                      ("O carro tem garantia?", "A moto tem garantia?"), ("Nossos carros são vendidos", "Nossos veículos são vendidos"),
                      ("Não vendemos carro com", "Não vendemos veículo com")]:
             s = s.replace(a, b)
+    if c.get("vendido"):
+        aviso = '<div class="preco">Vendido</div><div class="fipe">' + ESC(c.get("nota_vendido") or "Este veículo já foi vendido. Fale com a gente pelo WhatsApp para ver os outros carros disponíveis.") + '</div>'
+        s = re.sub(r'<div class="precoBox"><div class="preco">.*?</div>(<div class="fipe">.*?</div>)?</div>', '<div class="precoBox">' + aviso.replace('\\', '\\\\') + '</div>', s)
+        s = s.replace("Quero saber mais pelo WhatsApp", "Ver outros carros pelo WhatsApp")
+        s = s.replace(f'<span>{brl(c["preco"])}</span>', "<span>Vendido</span>")
+        s = s.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
     assert "City" not in s and "57.900" not in s and "64.748" not in s, [l for l in s.split("\n") if "City" in l][:3]
     open(os.path.join(RAIZ, p, "index.html"), "w", encoding="utf-8").write(s)
 
