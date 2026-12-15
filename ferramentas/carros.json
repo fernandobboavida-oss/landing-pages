@@ -1137,7 +1137,7 @@
   "versao_linha": "4ALL 1.6 16V · gasolina · automático",
   "destaques": [
    [
-    "Transferência de financiamento",
+    "Transferência de consórcio",
     "entrada de R$ 35.000 + 44 × R$ 1.380"
    ],
    [
@@ -1167,21 +1167,21 @@
     "Fui muito bem atendido pela Camila, que me deu total atenção no meu contato, me orientando em cada duvida que iria surgindo no atendimento."
    ]
   ],
-  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático, transferência de financiamento com entrada de R$ 35.000, na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
+  "descricao": "Suzuki Vitara 2020 4ALL 1.6 automático, transferência de consórcio com entrada de R$ 35.000, na House Iguaçu Car, em Mesquita/RJ. Fale pelo WhatsApp.",
   "og": "4ALL 1.6 automático. R$ 35.000. WhatsApp.",
   "consorcio": true,
   "faq_extra": [
    [
-    "Como funciona a transferência do financiamento?",
-    "Você paga R$ 35.000 de entrada e assume as 44 parcelas de R$ 1.380 que faltam no financiamento do Porto Bank, no total de R$ 95.720. A transferência depende da aprovação do banco.",
+    "Como funciona a transferência do consórcio?",
+    "É um consórcio já contemplado: você paga R$ 35.000 de entrada e assume as 44 parcelas de R$ 1.380 que faltam, no total de R$ 95.720. A transferência depende da aprovação da administradora.",
     "consorcio",
     "Tirar dúvida no WhatsApp"
    ]
   ],
   "suf_extra": {
-   "consorcio": "e tenho uma dúvida sobre a transferência do financiamento"
+   "consorcio": "e tenho uma dúvida sobre a transferência do consórcio"
   },
-  "nota_preco": "De entrada, para assumir o financiamento (Porto Bank), mais 44 parcelas de R$ 1.380 (total de R$ 95.720)."
+  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 44 parcelas de R$ 1.380 (total de R$ 95.720)."
  },
  "mt03-2025": {
   "selos": [
