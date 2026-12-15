@@ -274,7 +274,7 @@
   "destaques": [
    [
     "27.928 km",
-    "único dono"
+    "cerca de 3,5 mil km por ano"
    ],
    [
     "Multimídia",
@@ -282,7 +282,7 @@
    ],
    [
     "Câmera de ré",
-    "e computador de bordo"
+    "e sensor de estacionamento"
    ],
    [
     "Ar-condicionado",
@@ -291,6 +291,10 @@
    [
     "Airbags e ABS",
     "motorista e passageiro"
+   ],
+   [
+    "Laudo aprovado",
+    "estrutura sem avarias"
    ]
   ],
   "opcionais": [
@@ -321,7 +325,8 @@
      "Freios ABS",
      "Airbag motorista",
      "Airbag passageiro",
-     "Câmera de ré"
+     "Câmera de ré",
+     "Sensor de estacionamento"
     ]
    ],
    [
