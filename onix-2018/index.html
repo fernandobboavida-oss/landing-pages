@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Chevrolet Onix 2018 | House Iguaçu Car</title>
-<meta name="description" content="Chevrolet Onix 2018 LT 1.4 com 27.927 km, único dono, por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.">
+<meta name="description" content="Chevrolet Onix 2018 LT 1.4 com 27.928 km, único dono, por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.">
 <link rel="canonical" href="https://www.housecar.com.br/onix-2018/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chevrolet Onix 2018 | House Iguaçu Car">
-<meta property="og:description" content="LT 1.4 com 27.927 km, único dono. R$ 59.900. Fotos e WhatsApp.">
+<meta property="og:description" content="LT 1.4 com 27.928 km, único dono. R$ 59.900. Fotos e WhatsApp.">
 <meta property="og:image" content="https://www.housecar.com.br/onix-2018/site1.jpg">
 <script src="/assets/rastreio.js?v=f6a9412" defer></script>
 <script src="/assets/autoplay.js?v=f6a9412" defer></script>
@@ -84,7 +84,7 @@
   <div class="wrap card">
     <h2>O que o carro tem</h2>
     <div class="dest">
-      <div>27.927 km<small>único dono</small></div>
+      <div>27.928 km<small>único dono</small></div>
       <div>Multimídia<small>com Bluetooth e USB</small></div>
       <div>Câmera de ré<small>e computador de bordo</small></div>
       <div>Ar-condicionado<small>e direção hidráulica</small></div>
@@ -164,7 +164,7 @@ const cod={meta:"M",atendimento:"A",site:"S"}[ref.toLowerCase()]||ref;
 const msg=k=>(ref.toLowerCase()==="meta"?`Olá! Vi o anúncio do ${CARRO.nome} ${suf[k]||suf.principal}.`:`Olá! Vi a página do ${CARRO.nome} ${suf[k]||suf.principal}.`)+(cod?` #${cod}`:"");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-const ops=[["Conforto", ["Ar-condicionado", "Direção hidráulica", "Controle de som no volante", "Volante com regulagem de altura", "Encosto de cabeça traseiro", "Banco traseiro bipartido"]], ["Vidros e travas", ["Vidros elétricos", "Desembaçador traseiro", "Travas elétricas", "Limpador traseiro"]], ["Segurança", ["Alarme", "Freios ABS", "Airbag motorista", "Airbag passageiro", "Câmera de ré"]], ["Tecnologia", ["Multimídia", "Computador de bordo", "Bluetooth", "Entrada USB"]], ["Externo", ["Rodas de liga leve", "Para-choques na cor do veículo", "Farol de milha"]]];
+const ops=[["Conforto", ["Ar-condicionado", "Direção hidráulica", "Controle de som no volante", "Volante com regulagem de altura", "Encosto de cabeça traseiro", "Banco traseiro bipartido"]], ["Vidros e travas", ["Vidros elétricos", "Desembaçador traseiro", "Travas elétricas", "Limpador traseiro"]], ["Segurança", ["Alarme", "Freios ABS", "Airbag motorista", "Airbag passageiro", "Câmera de ré"]], ["Tecnologia", ["Multimídia", "Computador de bordo", "Bluetooth", "Entrada USB"]], ["Externo", ["Para-choques na cor do veículo"]]];
 document.getElementById("ops-sum").textContent="Ver todos os "+ops.reduce((n,[,l])=>n+l.length,0)+" opcionais";
 document.getElementById("ops").innerHTML=ops.map(([t,l])=>`<div><h3>${esc(t)}</h3><ul>${l.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
 
