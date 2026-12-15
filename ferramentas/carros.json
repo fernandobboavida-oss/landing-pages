@@ -359,7 +359,12 @@
   "descricao": "Chevrolet Onix 2018 LT 1.4 com 27.928 km, único dono, por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
   "og": "LT 1.4 com 27.928 km, único dono. R$ 59.900. Fotos e WhatsApp.",
   "apresentacao": true,
-  "videos": true
+  "videos": true,
+  "laudo": {
+   "w": 480,
+   "h": 679,
+   "texto": "Vistoria cautelar feita pela Super Visão em 12/12/2026. Resultado: <b>aprovado</b>, com a estrutura sem avarias aparentes. Todos os itens analisados, com fotos, estão no laudo."
+  }
  },
  "onix-2022": {
   "nome": "Onix Plus 2022",
