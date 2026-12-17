@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera a landing page de um carro a partir do modelo (city-2015/index.html)
+"""Gera a landing page de um carro a partir do modelo (ferramentas/modelo.txt, cópia da antiga página do City 2015)
 e dos dados em ferramentas/carros.json.
 
 Uso: python3 ferramentas/gerar.py <pasta> [<pasta> ...]
@@ -13,7 +13,7 @@ Blocos opcionais (saem da página quando faltam):
 import json, re, sys, os, html
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELO = os.path.join(RAIZ, "city-2015", "index.html")
+MODELO = os.path.join(RAIZ, "ferramentas", "modelo.txt")
 ESC = html.escape
 
 

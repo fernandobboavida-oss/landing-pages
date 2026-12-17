@@ -36,7 +36,7 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 Toda página tem dois vídeos de carro: `externo.mp4` (por fora) e `interno.mp4` (por dentro), com capas `externo-capa.jpg` ("VEJA POR FORA") e `interno-capa.jpg` ("VEJA POR DENTRO") nas cores da loja, além do vídeo de apresentação com legenda.
 
 ## Gerador de páginas (desde 14/12/2026)
-`python3 ferramentas/gerar.py <pasta>` monta a página a partir do modelo `city-2015/index.html` e dos dados em `ferramentas/carros.json`. Vídeos, laudo e FIPE são opcionais: o bloco sai quando o dado falta. Sem vídeo de apresentação, o topo mostra a primeira foto (`.foto-hero`).
+`python3 ferramentas/gerar.py <pasta>` monta a página a partir do modelo `ferramentas/modelo.txt` (a antiga página do City 2015, que saiu do ar) e dos dados em `ferramentas/carros.json`. Vídeos, laudo e FIPE são opcionais: o bloco sai quando o dado falta. Sem vídeo de apresentação, o topo mostra a primeira foto (`.foto-hero`).
 
 ### Carro vendido
 Em `carros.json`, `"vendido": true` troca o preço por "Vendido" (com aviso e botão "Ver outros carros pelo WhatsApp") e marca a página como `noindex`. Ao vender: marcar aqui, gerar a página, pausar o anúncio do carro no Meta e atualizar o painel no mesmo dia.
