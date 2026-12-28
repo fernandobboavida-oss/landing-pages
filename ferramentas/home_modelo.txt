@@ -54,7 +54,7 @@
   <div class="wrap lin">
     <div>
       <h1>Nosso estoque</h1>
-      <p>{{N}} carros à venda · atualizado em {{DATA}}</p>
+      <p>{{N}} ofertas · atualizado em {{DATA}}</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar carros">
       <button type="button" data-f="todos" aria-pressed="true">Todos ({{N}})</button>
@@ -84,7 +84,7 @@
 <footer class="band">House Iguaçu Car · Rua Icléia, 177 – Vila Nova, Mesquita/RJ · Informações dos veículos conforme anúncios publicados em houseiguacucar.com.br · <a href="/privacidade/">Política de privacidade</a></footer>
 
 <div class="bar">
-  <div class="t"><b>House Iguaçu Car</b><span>{{N}} carros à venda</span></div>
+  <div class="t"><b>House Iguaçu Car</b><span>{{N}} ofertas no estoque</span></div>
   <a class="btn sm" data-wa="barra" href="#">WhatsApp</a>
 </div>
 

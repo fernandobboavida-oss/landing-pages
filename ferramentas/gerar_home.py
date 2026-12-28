@@ -37,12 +37,13 @@ def ler(pasta):
         "preco": preco, "num": num, "cons": cons,
         "parc": f"+ {parc.group(1)} parcelas de {parc.group(2)}" if parc else "",
         "ano": fato("Ano"), "km": fato("Km"), "cambio": fato("Câmbio"),
-        "foto": next(f for f in ("site1.jpg", "apresentacao-capa.jpg") if os.path.exists(os.path.join(RAIZ, pasta, f))),
+        "linha": pega(r'<meta name="estoque-linha" content="([^"]*)"'),
+        "foto": next(f for f in ("card.jpg", "site1.jpg", "apresentacao-capa.jpg") if os.path.exists(os.path.join(RAIZ, pasta, f))),
     }
 
 
 def card(c):
-    meta = " · ".join(x for x in (c["ano"], f'{c["km"]} km' if c["km"] else "", (c["cambio"] or "").lower()) if x)
+    meta = c["linha"] or " · ".join(x for x in (c["ano"], f'{c["km"]} km' if c["km"] else "", (c["cambio"] or "").lower()) if x)
     preco = (f'<p class="pv"><small>Entrada</small>{E(c["preco"])}</p><p class="pc">{E(c["parc"])} · consórcio contemplado</p>'
              if c["cons"] else f'<p class="pv">{E(c["preco"])}</p>')
     return f'''<a class="carro" href="/{c["pasta"]}/" data-link data-auto="{1 if (c["cambio"] or "").lower().startswith("auto") else 0}" data-cons="{int(c["cons"])}">
@@ -72,7 +73,7 @@ def main():
     open(os.path.join(RAIZ, "index.html"), "w", encoding="utf-8").write(doc)
     for c in carros:
         print(f'{c["pasta"]:14} {c["preco"]:>10}  {"consórcio" if c["cons"] else ""}')
-    print(f"{len(carros)} carros na página inicial")
+    print(f"{len(carros)} ofertas na página inicial")
 
 
 if __name__ == "__main__":

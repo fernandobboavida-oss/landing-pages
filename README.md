@@ -44,3 +44,7 @@ Em `carros.json`, `"vendido": true` troca o preço por "Vendido" (com aviso e bo
 ## Página inicial (estoque)
 
 `python3 ferramentas/gerar_home.py` monta o `index.html` com um card por landing page, lendo nome, versão, preço, ano, km e câmbio da própria LP (modelo em `ferramentas/home_modelo.txt`). Mudou preço, criou LP nova ou um carro foi vendido (pasta apagada): rode de novo. Consórcio aparece como "Entrada + parcelas". A origem da visita (`?utm_source=`) segue para a LP do carro. Endereço que não existe mais cai no estoque (`404.html`).
+
+## Páginas feitas à mão
+
+- `durango-2013/` e `lancha-cimitarra-270/` (cota náutica, WhatsApp do Fernando) não saem do gerador. A vitrine lê a linha do card da tag `<meta name="estoque-linha">` e a foto de `card.jpg`, quando existem.
