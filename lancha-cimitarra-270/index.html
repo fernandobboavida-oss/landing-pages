@@ -157,7 +157,7 @@ const faq=[
 ["O que está incluso na mensalidade?","A mensalidade é de R$ 1.101,28 e inclui o marinheiro, a marina e o serviço de administração. O combustível é pago por quem usa a lancha, e a manutenção é dividida entre os 7 cotistas.","custo","Perguntar sobre os custos"],
 ["Aceita carro na negociação?","Sim, mediante avaliação. Mande os dados e fotos do seu carro pelo WhatsApp.","troca","Oferecer meu carro"],
 ["Posso ver a lancha antes?","Pode. A lancha fica na BR Marinas, em Itacuruçá. Combine a visita pelo WhatsApp.","visita","Agendar visita"],
-["Por que a cota está à venda?","O cotista atual vai se mudar.","principal","Falar no WhatsApp"]];
+["Por que a cota está à venda?","Por motivo de mudança.","principal","Falar no WhatsApp"]];
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
 const tr=document.getElementById("track");
 tr.innerHTML=Array.from({length:9},(_,i)=>`<figure class="v"><img src="site${i+1}.jpg" alt="Cimitarra 270, foto ${i+1}" loading="${i<2?"eager":"lazy"}" width="576" height="1024"></figure>`).join("");
