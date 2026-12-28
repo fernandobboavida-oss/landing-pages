@@ -488,7 +488,7 @@
   "combustivel": "Flex",
   "cor": "Cinza",
   "portas": 4,
-  "preco": 28900,
+  "preco": 31900,
   "fipe": 38760,
   "fipe_mes": "dezembro 2026",
   "versao_linha": "Tendance 1.5 8V · flex · manual · 4 portas",
@@ -591,8 +591,8 @@
   "suf_extra": {
    "leilao": "e tenho uma dúvida sobre a passagem por leilão"
   },
-  "descricao": "Citroën C3 2014 Tendance 1.5 com teto panorâmico por R$ 28.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
-  "og": "Tendance 1.5, teto panorâmico. R$ 28.900. Fotos e WhatsApp."
+  "descricao": "Citroën C3 2014 Tendance 1.5 com teto panorâmico por R$ 31.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "Tendance 1.5, teto panorâmico. R$ 31.900. Fotos e WhatsApp."
  },
  "ka-2019": {
   "nome": "Ka 2019",
@@ -1182,5 +1182,177 @@
    "consorcio": "e tenho uma dúvida sobre a transferência do consórcio"
   },
   "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 44 parcelas de R$ 1.380 (total de R$ 95.720)."
+ },
+ "argo-2020": {
+  "selos": [
+   "Sem passagem por leilão",
+   "Sem GNV"
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Volante com regulagem de altura",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Apple CarPlay",
+     "Bluetooth",
+     "Entrada USB",
+     "Controle de som no volante",
+     "Computador de bordo",
+     "Câmera de ré",
+     "Limitador de velocidade"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro",
+     "Limpador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme"
+    ]
+   ],
+   [
+    "Acabamento",
+    [
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "fotos": 9,
+  "doc": "Este Argo está com o IPVA pago e licenciado.",
+  "nome": "Argo 2020",
+  "marca": "FIAT",
+  "ano": "2019/2020",
+  "km": 163911,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Cinza",
+  "portas": 4,
+  "preco": 46900,
+  "versao_linha": "Drive 1.0 Firefly · flex · manual · 4 portas",
+  "destaques": [
+   [
+    "Multimídia",
+    "com Apple CarPlay"
+   ],
+   [
+    "Câmera de ré",
+    "e limitador de velocidade"
+   ],
+   [
+    "Ar-condicionado",
+    "e direção elétrica"
+   ],
+   [
+    "Airbags e ABS",
+    "motorista e passageiro"
+   ],
+   [
+    "Motor 1.0 Firefly",
+    "flex, sem GNV"
+   ],
+   [
+    "IPVA pago",
+    "e licenciado"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "descricao": "Fiat Argo 2020 Drive 1.0 com multimídia e câmera de ré por R$ 46.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "Drive 1.0, multimídia com CarPlay e câmera de ré. R$ 46.900. Fotos e WhatsApp."
+ },
+ "saveiro-2017": {
+  "selos": [
+   "Sem passagem por leilão",
+   "Sem GNV",
+   "Manual e chave reserva"
+  ],
+  "opcionais": [],
+  "fotos": 10,
+  "doc": "",
+  "nome": "Saveiro 2017",
+  "marca": "VOLKSWAGEN",
+  "ano": "2016/2017",
+  "km": 164711,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Prata",
+  "portas": 2,
+  "preco": 74900,
+  "versao_linha": "Cross 1.6 16V cabine dupla · flex · manual · 2 portas",
+  "destaques": [
+   [
+    "Cabine dupla",
+    "versão Cross"
+   ],
+   [
+    "Capota marítima",
+    "na caçamba"
+   ],
+   [
+    "Ar-condicionado",
+    "original"
+   ],
+   [
+    "Motor 1.6 16V",
+    "flex, sem GNV"
+   ],
+   [
+    "Manual",
+    "e chave reserva"
+   ],
+   [
+    "Vídeo completo",
+    "por fora e por dentro"
+   ]
+  ],
+  "avaliacoes": [
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "videos": true,
+  "descricao": "VW Saveiro Cross 2017 cabine dupla 1.6 com capota marítima por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeo e fale pelo WhatsApp.",
+  "og": "Cross cabine dupla 1.6, capota marítima. R$ 74.900. Fotos, vídeo e WhatsApp."
  }
 }
