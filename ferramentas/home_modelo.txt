@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Estoque House Iguaçu Car | Seminovos em Mesquita/RJ</title>
+<meta name="description" content="{{N}} carros seminovos à venda na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeos, preço e fale pelo WhatsApp.">
+<link rel="canonical" href="https://www.housecar.com.br/">
+<meta property="og:title" content="Estoque House Iguaçu Car">
+<meta property="og:description" content="{{N}} seminovos à venda em Mesquita/RJ. Veja fotos e preço de cada carro.">
+<meta property="og:image" content="https://www.housecar.com.br/onix-2024/site1.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/landing.css">
+<script type="application/ld+json">{{LD}}</script>
+<style>
+.cab h1{font-size:clamp(30px,4vw,44px);font-weight:900}
+.cab p{margin:6px 0 0;color:var(--mut)}
+.cab .lin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+.filtros button{font:500 15px Roboto,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--blue);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.carro{display:flex;flex-direction:column;background:var(--card);border-radius:12px;overflow:hidden;text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.06);transition:box-shadow .15s}
+.carro:hover{box-shadow:0 4px 14px rgba(15,23,42,.12)}
+.carro:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.carro img{width:100%;height:auto;flex:none;aspect-ratio:4/3;object-fit:cover;display:block;background:#dfe2e8}
+.cx{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.mc{margin:0;font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
+.carro h2{font-size:22px;font-weight:900;margin:2px 0 2px}
+.vs{margin:0;font-size:14px;color:var(--mut)}
+.mt{margin:8px 0 0;font-size:14px;color:var(--ink)}
+.pv{margin:12px 0 0;font-size:28px;font-weight:900;color:var(--strong);line-height:1;white-space:nowrap}
+.pv small{display:block;font-size:13px;font-weight:500;color:var(--mut);margin-bottom:4px}
+.pc{margin:4px 0 0;font-size:13px;color:var(--mut)}
+.vm{margin-top:auto;padding-top:14px;font:700 14px "Roboto Condensed",Roboto,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--blue)}
+.carro[hidden]{display:none}
+.vazio{grid-column:1/-1;text-align:center;color:var(--mut)}
+.conf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px}
+.conf div{background:var(--card);border-radius:12px;padding:16px 18px}
+.conf b{display:block;color:var(--strong);font-size:17px;margin-bottom:4px}
+.conf span{color:var(--mut);font-size:15px}
+</style>
+</head>
+<body data-carro="">
+<header class="band top">
+  <div class="logo"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path d="M17 2 2 14h4v14h22V14h4z" fill="#fff"/><rect x="11" y="17" width="12" height="7" rx="2" fill="#000399"/></svg><div>HOUSE IGUAÇU CAR<small>Seminovos em Mesquita/RJ</small></div></div>
+  <div class="info">Seg a sex 9h às 17h · Sáb 9h às 13h</div>
+  <a class="btn sm" data-wa="topo" href="#">WhatsApp</a>
+</header>
+
+<section class="band cab">
+  <div class="wrap lin">
+    <div>
+      <h1>Nosso estoque</h1>
+      <p>{{N}} carros à venda · atualizado em {{DATA}}</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar carros">
+      <button type="button" data-f="todos" aria-pressed="true">Todos ({{N}})</button>
+      <button type="button" data-f="auto" aria-pressed="false">Automáticos ({{N_AUTO}})</button>
+      <button type="button" data-f="cons" aria-pressed="false">Consórcio ({{N_CONS}})</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap grade" id="grade">
+{{CARDS}}
+    <p class="vazio" id="vazio" hidden>Nenhum carro neste filtro agora.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="conf">
+      <div><b>Documentação em dia</b><span>Não vendemos carro com documentação pendente.</span></div>
+      <div><b>Venha ver de perto</b><span>Rua Icléia, 177 – Vila Nova, Mesquita/RJ. Agende sua visita pelo WhatsApp.</span></div>
+      <div><b>Troca e financiamento</b><span>Avaliamos seu carro na troca e fazemos a simulação do financiamento.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">House Iguaçu Car · Rua Icléia, 177 – Vila Nova, Mesquita/RJ · Informações dos veículos conforme anúncios publicados em houseiguacucar.com.br · <a href="/privacidade/">Política de privacidade</a></footer>
+
+<div class="bar">
+  <div class="t"><b>House Iguaçu Car</b><span>{{N}} carros à venda</span></div>
+  <a class="btn sm" data-wa="barra" href="#">WhatsApp</a>
+</div>
+
+<script src="/assets/rastreio.js" defer></script>
+<script>
+{
+const WHATS="{{WHATS}}";
+const qs=new URLSearchParams(location.search);
+const ref=(qs.get("utm_source")||qs.get("ref")||"").replace(/[^a-z0-9-]/gi,"").slice(0,30);
+const cod={meta:"M",atendimento:"A",site:"S"}[ref.toLowerCase()]||ref;
+const msg="Olá! Vi o estoque no site da House Iguaçu Car e quero saber mais."+(cod?` #${cod}`:"");
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`;a.target="_blank";a.rel="noopener";});
+// a origem da visita (utm) segue para a página do carro
+if(location.search)document.querySelectorAll("[data-link]").forEach(a=>{a.href=a.getAttribute("href")+location.search;});
+const bts=[...document.querySelectorAll("[data-f]")],cards=[...document.querySelectorAll(".carro")],vazio=document.getElementById("vazio");
+bts.forEach(b=>b.addEventListener("click",()=>{
+  const f=b.dataset.f;let n=0;
+  bts.forEach(x=>x.setAttribute("aria-pressed",x===b));
+  cards.forEach(c=>{const ok=f==="todos"||(f==="auto"&&c.dataset.auto==="1")||(f==="cons"&&c.dataset.cons==="1");c.hidden=!ok;if(ok)n++;});
+  vazio.hidden=n>0;
+}));
+}
+</script>
+</body>
+</html>

@@ -40,3 +40,7 @@ Toda página tem dois vídeos de carro: `externo.mp4` (por fora) e `interno.mp4`
 
 ### Carro vendido
 Em `carros.json`, `"vendido": true` troca o preço por "Vendido" (com aviso e botão "Ver outros carros pelo WhatsApp") e marca a página como `noindex`. Ao vender: marcar aqui, gerar a página, pausar o anúncio do carro no Meta e atualizar o painel no mesmo dia.
+
+## Página inicial (estoque)
+
+`python3 ferramentas/gerar_home.py` monta o `index.html` com um card por landing page, lendo nome, versão, preço, ano, km e câmbio da própria LP (modelo em `ferramentas/home_modelo.txt`). Mudou preço, criou LP nova ou um carro foi vendido (pasta apagada): rode de novo. Consórcio aparece como "Entrada + parcelas". A origem da visita (`?utm_source=`) segue para a LP do carro. Endereço que não existe mais cai no estoque (`404.html`).
