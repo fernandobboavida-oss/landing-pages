@@ -172,7 +172,6 @@ document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS
 document.querySelectorAll("[data-wa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("Contact",{botao:a.dataset.wa});}catch(e){}}));
 document.querySelectorAll("[data-google]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerAvaliacoes");}catch(e){}}));
 document.querySelectorAll("[data-mapa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerMapa");}catch(e){}}));
-document.querySelectorAll("[data-laudo]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerCautelar");}catch(e){}}));
 document.querySelectorAll("video").forEach(vd=>{let ok=false;const fire=()=>{if(ok||vd.muted)return;ok=true;try{window.lpTrack&&lpTrack("VideoPlay",{video:(vd.getAttribute("src")||"").replace(".mp4","")});}catch(e){}};vd.addEventListener("play",fire);vd.addEventListener("volumechange",()=>{if(!vd.paused)fire();});});
 }
 </script>

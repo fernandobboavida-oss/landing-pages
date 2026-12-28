@@ -106,20 +106,6 @@
   </div>
 </section>
 
-<section class="band" style="padding-top:0">
-  <div class="wrap">
-    <div class="card laudo">
-      <a href="laudo-cautelar.pdf" target="_blank" rel="noopener" data-laudo><img src="laudo-capa.jpg" alt="Primeira página do laudo cautelar do CR-V 2011" width="477" height="680" loading="lazy"></a>
-      <div>
-        <h2>Laudo cautelar</h2>
-        <p style="margin:0 0 10px">Vistoria cautelar feita pela 3ª Visão em 15/09/2026. Resultado: <b>aprovado com apontamento</b> (nota 70%). Todos os itens analisados, com fotos, estão no laudo.</p>
-        <p style="margin:0 0 10px"><b>Este veículo tem passagem por leilão.</b> Por isso o preço fica abaixo da tabela FIPE. Venha conhecer o carro pessoalmente e tire todas as dúvidas antes de fechar.</p>
-        <a class="btn ghost sm" href="laudo-cautelar.pdf" target="_blank" rel="noopener" data-laudo>Ver laudo completo (PDF)</a>
-        <p style="margin:10px 0 0;font-size:13px;color:var(--mut)">Placa, chassi e números de identificação foram ocultados para proteger o veículo.</p>
-      </div>
-    </div>
-  </div>
-</section>
 <section class="band" style="padding-top:0" id="avaliacoes">
   <div class="wrap">
     <div class="aval-top">
@@ -207,7 +193,6 @@ document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS
 document.querySelectorAll("[data-wa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("Contact",{botao:a.dataset.wa});}catch(e){}}));
 document.querySelectorAll("[data-google]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerAvaliacoes");}catch(e){}}));
 document.querySelectorAll("[data-mapa]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerMapa");}catch(e){}}));
-document.querySelectorAll("[data-laudo]").forEach(a=>a.addEventListener("click",()=>{try{window.lpTrack&&lpTrack("VerCautelar");}catch(e){}}));
 document.querySelectorAll("video").forEach(vd=>{let ok=false;const fire=()=>{if(ok||vd.muted)return;ok=true;try{window.lpTrack&&lpTrack("VideoPlay",{video:(vd.getAttribute("src")||"").replace(".mp4","")});}catch(e){}};vd.addEventListener("play",fire);vd.addEventListener("volumechange",()=>{if(!vd.paused)fire();});});
 }
 </script>

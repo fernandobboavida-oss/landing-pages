@@ -22,7 +22,7 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 3. Mensagem do WhatsApp sempre no formato `Vi a página do <carro> e quero ... (ref <origem>)`. A origem vem de `utm_source` (ou `ref`/hash).
 4. Dois links por página: `?utm_source=meta` só no anúncio (pixel mede); `?utm_source=atendimento` para a equipe enviar ao cliente (pixel desligado; Clarity marca a origem).
 5. Rastreio: `/assets/rastreio.js` (pixel 2720605281597909 da conta HOUSE CAR + Clarity zr02mahrst), `/assets/autoplay.js` (vídeo de apresentação começa sozinho; toque no vídeo liga o som), `/assets/galeria.js` (foto em tela cheia ao tocar) e `/assets/landing.css` (responsivo). Sempre com `?v=<hash>`.
-6. Laudo cautelar em PDF com placa, chassi, motor, etiquetas, QR codes e número do laudo borrados; prévia aprovada pelo Fernando antes de publicar.
+6. Laudo cautelar não vai nas páginas para cliente final (decisão do Fernando, 28/12/2026). O laudo fica só no site Boa Vida Repasses.
 7. No Meta: campanha da landing page com `[LP]` no nome; anúncio direto ao WhatsApp com o nome do carro no nome do anúncio.
 8. Depois de publicar: incluir a página na lista do painel (dataset `paginas`) com o mesmo nome de carro.
 
@@ -36,7 +36,7 @@ Usado pela rotina diária do vendaIA e pelo painel "Landing pages" (aba Métrica
 Toda página tem dois vídeos de carro: `externo.mp4` (por fora) e `interno.mp4` (por dentro), com capas `externo-capa.jpg` ("VEJA POR FORA") e `interno-capa.jpg` ("VEJA POR DENTRO") nas cores da loja, além do vídeo de apresentação com legenda.
 
 ## Gerador de páginas (desde 14/12/2026)
-`python3 ferramentas/gerar.py <pasta>` monta a página a partir do modelo `ferramentas/modelo.txt` (a antiga página do City 2015, que saiu do ar) e dos dados em `ferramentas/carros.json`. Vídeos, laudo e FIPE são opcionais: o bloco sai quando o dado falta. Sem vídeo de apresentação, o topo mostra a primeira foto (`.foto-hero`).
+`python3 ferramentas/gerar.py <pasta>` monta a página a partir do modelo `ferramentas/modelo.txt` (a antiga página do City 2015, que saiu do ar) e dos dados em `ferramentas/carros.json`. Vídeos e FIPE são opcionais: o bloco sai quando o dado falta. Sem vídeo de apresentação, o topo mostra a primeira foto (`.foto-hero`).
 
 ### Carro vendido
 Em `carros.json`, `"vendido": true` troca o preço por "Vendido" (com aviso e botão "Ver outros carros pelo WhatsApp") e marca a página como `noindex`. Ao vender: marcar aqui, gerar a página, pausar o anúncio do carro no Meta e atualizar o painel no mesmo dia.

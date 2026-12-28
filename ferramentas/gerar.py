@@ -7,7 +7,6 @@ Uso: python3 ferramentas/gerar.py <pasta> [<pasta> ...]
 Blocos opcionais (saem da página quando faltam):
 - apresentacao: sem o vídeo de apresentação, o topo mostra a 1ª foto.
 - videos: sem externo/interno, a seção de vídeos sai.
-- laudo: sem laudo, a seção sai.
 - fipe: sem FIPE conferida, a linha da FIPE sai.
 """
 import json, re, sys, os, html
@@ -83,14 +82,7 @@ def gerar(p, c):
     s = entre(s, '<div class="dest">', "</div>\n    <details", f'<div class="dest">{dest}\n    ', incl_fim=False)
     if not c.get("opcionais"):
         s = troca(s, '\n    <details class="ops-det"><summary id="ops-sum">Ver todos os opcionais</summary><div class="ops" id="ops"></div></details>', "")
-    # laudo
-    if c.get("laudo"):
-        L = c["laudo"]
-        s = troca(s, 'alt="Primeira página do laudo cautelar do City 2015" width="480" height="678"', f'alt="Primeira página do laudo cautelar do {ESC(nome)}" width="{L["w"]}" height="{L["h"]}"')
-        a = s.index('<p style="margin:0 0 10px">Vistoria cautelar'); b = s.index("</p>", a) + 4
-        s = s[:a] + f'<p style="margin:0 0 10px">{L["texto"]}</p>' + s[b:]
-    if not c.get("laudo"):
-        s = entre(s, '<section class="band" style="padding-top:0">\n  <div class="wrap">\n    <div class="card laudo">', "</section>\n", "")
+    # laudo cautelar: não vai na página do cliente final (regra do Fernando, 28/12/2026); fica só no Boa Vida Repasses
     # avaliações
     figs = "".join(f'      <figure class="card"><blockquote>“{ESC(t)}”</blockquote><figcaption>{ESC(a)} · Avaliação no Google</figcaption></figure>\n' for a, t in c["avaliacoes"])
     i = s.index('<div class="aval">') + len('<div class="aval">\n')
