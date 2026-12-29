@@ -1265,7 +1265,9 @@
   "suf_extra": {
    "consorcio": "e tenho uma dúvida sobre a transferência do consórcio"
   },
-  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 44 parcelas de R$ 1.380 (total de R$ 95.720)."
+  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 44 parcelas de R$ 1.380 (total de R$ 95.720).",
+  "apresentacao": true,
+  "videos": true
  },
  "argo-2020": {
   "selos": [
