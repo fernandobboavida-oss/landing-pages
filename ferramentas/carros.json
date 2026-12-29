@@ -34,8 +34,8 @@
     "frontais, laterais e de cortina"
    ],
    [
-    "Pintura original",
-    "e 4 pneus novos"
+    "4 pneus novos",
+    "revisão e óleo do câmbio trocados"
    ]
   ],
   "opcionais": [
@@ -859,7 +859,60 @@
    "Manual e chave reserva",
    "Sem passagem por leilão, sinistro ou recuperação"
   ],
-  "opcionais": [],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Bancos de couro",
+     "Ar-condicionado digital dual zone",
+     "Teto solar",
+     "Direção hidráulica",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Multimídia",
+     "Computador de bordo",
+     "Controle de velocidade",
+     "Controle de som no volante",
+     "Retrovisor fotocrômico"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos dianteiros e traseiros",
+     "Travas elétricas",
+     "Retrovisores elétricos",
+     "Desembaçador traseiro",
+     "Limpador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbags frontais e laterais",
+     "Freios ABS",
+     "Alarme",
+     "Farol de neblina",
+     "Farol de milha"
+    ]
+   ],
+   [
+    "Mecânica e acabamento",
+    [
+     "Tração 4x4",
+     "Rodas de liga leve",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
   "fotos": 12,
   "doc": "Este CR-V está com o IPVA pago e licenciado.",
   "nome": "CR-V 2015",
@@ -886,6 +939,18 @@
    [
     "Manual e chave reserva",
     "sem GNV"
+   ],
+   [
+    "Teto solar",
+    "e bancos de couro"
+   ],
+   [
+    "Ar digital dual zone",
+    "e multimídia"
+   ],
+   [
+    "IPVA pago",
+    "e licenciado"
    ]
   ],
   "avaliacoes": [
@@ -911,7 +976,7 @@
   ],
   "opcionais": [],
   "fotos": 8,
-  "doc": "",
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Versa está com o IPVA 2026 pago.",
   "nome": "Versa 2018",
   "marca": "NISSAN",
   "ano": "2017/2018",
@@ -1164,8 +1229,8 @@
     "manual e chave reserva"
    ],
    [
-    "Bancos de couro",
-    "e rodas de liga leve"
+    "Rodas de liga leve",
+    "e farol de neblina"
    ],
    [
     "IPVA pago",
