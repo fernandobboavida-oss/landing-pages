@@ -135,3 +135,9 @@ footer a{display:inline-block;padding:8px 0}
 @media(max-width:860px){.aval{grid-template-columns:minmax(0,1fr);gap:10px}.aval figure{padding:14px 16px}}
 .nota.mini{margin:8px 0 8px;font-size:14px;gap:4px}.nota.mini b{font-size:15px;font-weight:800;color:#ec8c30}.nota.mini span{color:var(--mut);text-decoration:underline}
 .foto-hero{border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#0b0d12}.foto-hero img{width:100%;height:100%;object-fit:cover;display:block}
+
+a.logo{color:#fff;text-decoration:none}
+.estq{order:2;margin-left:auto;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:0 14px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap}
+.estq:hover{background:rgba(255,255,255,.12)}
+.top .info{order:1}
+.top .btn{order:3}
