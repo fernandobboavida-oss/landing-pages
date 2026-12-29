@@ -266,7 +266,7 @@
   "cor": "Prata",
   "portas": 4,
   "preco": 59900,
-  "fipe": null,
+  "fipe": 57133,
   "versao_linha": "LT 1.4 8V · flex · manual · 4 portas",
   "selos": [
    "Único dono",
@@ -371,7 +371,8 @@
    "w": 480,
    "h": 679,
    "texto": "Vistoria cautelar feita pela Super Visão em 12/12/2026. Resultado: <b>aprovado</b>, com a estrutura sem avarias aparentes. Todos os itens analisados, com fotos, estão no laudo."
-  }
+  },
+  "fipe_mes": "dezembro 2026"
  },
  "onix-2022": {
   "nome": "Onix Plus 2022",
@@ -1034,6 +1035,14 @@
    [
     "Manual e chave reserva",
     "sem leilão ou sinistro"
+   ],
+   [
+    "Porta-malas",
+    "510 litros"
+   ],
+   [
+    "IPVA pago",
+    "e licenciado"
    ]
   ],
   "avaliacoes": [
@@ -1153,6 +1162,14 @@
    [
     "Único dono",
     "manual e chave reserva"
+   ],
+   [
+    "Bancos de couro",
+    "e rodas de liga leve"
+   ],
+   [
+    "IPVA pago",
+    "e licenciado"
    ]
   ],
   "avaliacoes": [
@@ -1292,7 +1309,9 @@
    ]
   ],
   "descricao": "Fiat Argo 2020 Drive 1.0 com multimídia e câmera de ré por R$ 46.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
-  "og": "Drive 1.0, multimídia com CarPlay e câmera de ré. R$ 46.900. Fotos e WhatsApp."
+  "og": "Drive 1.0, multimídia com CarPlay e câmera de ré. R$ 46.900. Fotos e WhatsApp.",
+  "fipe": 52263,
+  "fipe_mes": "dezembro 2026"
  },
  "saveiro-2017": {
   "selos": [
@@ -1300,9 +1319,55 @@
    "Sem GNV",
    "Manual e chave reserva"
   ],
-  "opcionais": [],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção hidráulica",
+     "Banco do motorista com ajuste de altura",
+     "Volante com regulagem de altura",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Computador de bordo",
+     "Controle de velocidade",
+     "Controle de som no volante",
+     "Entrada USB"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Retrovisores elétricos"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme",
+     "Farol de neblina"
+    ]
+   ],
+   [
+    "Acabamento",
+    [
+     "Rodas de liga leve",
+     "Protetor de caçamba"
+    ]
+   ]
+  ],
   "fotos": 8,
-  "doc": "",
+  "doc": "Sim. Não vendemos carro com documentação pendente. Esta Saveiro está com o IPVA 2026 pago e vistoriada, sem multas pendentes.",
   "nome": "Saveiro 2017",
   "marca": "VOLKSWAGEN",
   "ano": "2016/2017",
@@ -1356,7 +1421,9 @@
   "videos": true,
   "descricao": "VW Saveiro Cross 2017 cabine dupla 1.6 com capota marítima por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeo e fale pelo WhatsApp.",
   "og": "Cross cabine dupla 1.6, capota marítima. R$ 74.900. Fotos, vídeo e WhatsApp.",
-  "apresentacao": true
+  "apresentacao": true,
+  "fipe": 76794,
+  "fipe_mes": "dezembro 2026"
  },
  "city-2015": {
   "nome": "City 2015",
