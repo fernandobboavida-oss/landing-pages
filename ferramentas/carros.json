@@ -1140,7 +1140,9 @@
   "suf_extra": {
    "consorcio": "e tenho uma dúvida sobre a transferência do consórcio"
   },
-  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 37 parcelas de R$ 980 (total de R$ 51.760)."
+  "nota_preco": "De entrada, para assumir o consórcio já contemplado, mais 37 parcelas de R$ 980 (total de R$ 51.760).",
+  "apresentacao": true,
+  "videos": true
  },
  "vitara-2020": {
   "selos": [
