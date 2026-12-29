@@ -39,7 +39,7 @@
       <p class="confia">Estamos há mais de 9 anos no mercado e já vendemos mais de mil carros. Sempre com transparência e anúncios reais.</p>
     </div>
     <div class="vbox">
-      <div class="foto-hero"><img src="site1.jpg?v=1df39874" alt="City 2015, foto principal" width="1280" height="960" fetchpriority="high"></div>
+      <div class="foto-hero"><img src="site1.jpg?v=181ca196" alt="City 2015, foto principal" width="1280" height="960" fetchpriority="high"></div>
     </div>
     <div class="card ficha m-oculta">
       <div class="marca">HONDA</div>
@@ -74,8 +74,8 @@
   <div class="wrap">
     <h2>Veja o carro em vídeo</h2>
     <div class="vids">
-      <div><div class="vwrap"><video aria-label="Vídeo do City 2015 por fora" src="externo.mp4?v=1df39874" poster="externo-capa.jpg?v=1df39874" controls playsinline preload="none"></video></div></div>
-      <div><div class="vwrap"><video aria-label="Vídeo do City 2015 por dentro" src="interno.mp4?v=1df39874" poster="interno-capa.jpg?v=1df39874" controls playsinline preload="none"></video></div></div>
+      <div><div class="vwrap"><video aria-label="Vídeo do City 2015 por fora" src="externo.mp4?v=181ca196" poster="externo-capa.jpg?v=181ca196" controls playsinline preload="none"></video></div></div>
+      <div><div class="vwrap"><video aria-label="Vídeo do City 2015 por dentro" src="interno.mp4?v=181ca196" poster="interno-capa.jpg?v=181ca196" controls playsinline preload="none"></video></div></div>
     </div>
   </div>
 </section>
@@ -156,7 +156,7 @@
 
 <script>
 {
-const CARRO={nome:"City 2015",fotos:13};
+const CARRO={nome:"City 2015",fotos:10};
 const WHATS="5521976254507";
 const qs=new URLSearchParams(location.search);
 const ref=(qs.get("utm_source")||qs.get("ref")||(location.hash||"").replace("#","")).replace(/[^a-z0-9-]/gi,"").slice(0,30);
@@ -180,7 +180,7 @@ const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma n
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
 
 const tr=document.getElementById("track");
-tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg?v=1df39874" alt="City 2015, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
+tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg?v=181ca196" alt="City 2015, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
 const go=d=>tr.scrollBy({left:d*(tr.clientWidth*.8),behavior:"smooth"});
 document.getElementById("prev").onclick=()=>go(-1);document.getElementById("next").onclick=()=>go(1);
 tr.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1);});
