@@ -1467,5 +1467,109 @@
   "videos": true,
   "descricao": "Honda City 2015 EX 1.5 automático com GNV por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeos e fale pelo WhatsApp.",
   "og": "EX 1.5 automático CVT com GNV, preto fosco. R$ 59.900. Fotos, vídeos e WhatsApp."
+ },
+ "ka-sedan-2015": {
+  "nome": "Ka Sedan 2015",
+  "marca": "FORD",
+  "ano": "2015/2015",
+  "km": 138241,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelho",
+  "portas": 4,
+  "preco": 33900,
+  "versao_linha": "SE 1.0 12V · flex · manual · 4 portas",
+  "selos": [
+   "Manual e chave reserva",
+   "Sem passagem por leilão",
+   "Sem GNV"
+  ],
+  "destaques": [
+   [
+    "Ar-condicionado",
+    "e direção elétrica"
+   ],
+   [
+    "Vidros e travas",
+    "elétricos"
+   ],
+   [
+    "Airbags e ABS",
+    "motorista e passageiro"
+   ],
+   [
+    "Som com USB",
+    "e comando no volante"
+   ],
+   [
+    "Manual",
+    "e chave reserva"
+   ],
+   [
+    "IPVA pago",
+    "e licenciado"
+   ]
+  ],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Ar-condicionado",
+     "Direção elétrica",
+     "Encosto de cabeça traseiro",
+     "Porta-copos"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Computador de bordo",
+     "Controle de som no volante",
+     "Entrada USB"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos",
+     "Travas elétricas",
+     "Desembaçador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme",
+     "Farol de milha"
+    ]
+   ],
+   [
+    "Acabamento",
+    [
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
+  "fotos": 10,
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este Ka Sedan está com o IPVA pago e licenciado.",
+  "avaliacoes": [
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "descricao": "Ford Ka Sedan 2015 SE 1.0 manual com ar e direção por R$ 33.900 na House Iguaçu Car, em Mesquita/RJ. Veja as fotos e fale pelo WhatsApp.",
+  "og": "SE 1.0 manual, ar, direção e manual com chave reserva. R$ 33.900. Fotos e WhatsApp."
  }
 }
