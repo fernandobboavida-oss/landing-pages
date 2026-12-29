@@ -131,7 +131,7 @@ def gerar(p, c):
     if c.get("fonte"):  # carro que ainda não está anunciado no site da loja
         s = s.replace("Informações do veículo conforme anúncio publicado em houseiguacucar.com.br", c["fonte"])
     # o modelo foi feito a partir de um City: confere que nada do exemplo sobrou (num City de verdade, o nome pode aparecer)
-    assert ("City" in c["nome"] or "City" not in s) and "57.900" not in s and "64.748" not in s, [l for l in s.split("\n") if "City" in l][:3]
+    assert ("City" in c["nome"] or "City" not in s) and "57.900" not in s and (c.get("fipe") == 64748 or "64.748" not in s), [l for l in s.split("\n") if "City" in l][:3]
     open(os.path.join(RAIZ, p, "index.html"), "w", encoding="utf-8").write(s)
 
 

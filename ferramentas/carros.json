@@ -1365,7 +1365,7 @@
   "cor": "Preto fosco",
   "portas": 4,
   "preco": 59900,
-  "fipe": 64643,
+  "fipe": 64748,
   "fipe_mes": "dezembro 2026",
   "versao_linha": "EX 1.5 16V · flex e GNV · automático CVT · 4 portas",
   "selos": [
@@ -1398,9 +1398,58 @@
     "nem luz de injeção"
    ]
   ],
-  "opcionais": [],
+  "opcionais": [
+   [
+    "Conforto",
+    [
+     "Bancos de couro",
+     "Ar-condicionado digital",
+     "Direção elétrica",
+     "Volante com regulagem de altura",
+     "Banco traseiro bipartido",
+     "Encosto de cabeça traseiro",
+     "Porta-copos",
+     "Insulfilm"
+    ]
+   ],
+   [
+    "Tecnologia",
+    [
+     "Computador de bordo",
+     "Controle de velocidade",
+     "Controle de som no volante",
+     "Entrada USB"
+    ]
+   ],
+   [
+    "Vidros e travas",
+    [
+     "Vidros elétricos dianteiros e traseiros",
+     "Travas elétricas",
+     "Retrovisores elétricos",
+     "Desembaçador traseiro"
+    ]
+   ],
+   [
+    "Segurança",
+    [
+     "Airbag motorista",
+     "Airbag passageiro",
+     "Freios ABS",
+     "Alarme",
+     "Farol de neblina"
+    ]
+   ],
+   [
+    "Acabamento",
+    [
+     "Rodas de liga leve",
+     "Para-choques na cor do veículo"
+    ]
+   ]
+  ],
   "fotos": 13,
-  "doc": "",
+  "doc": "Sim. Não vendemos carro com documentação pendente. Este City está com o IPVA 2026 pago e licenciado.",
   "avaliacoes": [
    [
     "Tatiane T.",
@@ -1417,7 +1466,6 @@
   ],
   "videos": true,
   "descricao": "Honda City 2015 EX 1.5 automático com GNV por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeos e fale pelo WhatsApp.",
-  "og": "EX 1.5 automático CVT com GNV, preto fosco. R$ 59.900. Fotos, vídeos e WhatsApp.",
-  "fonte": "Informações do veículo conforme fotos e vídeos do próprio carro"
+  "og": "EX 1.5 automático CVT com GNV, preto fosco. R$ 59.900. Fotos, vídeos e WhatsApp."
  }
 }
