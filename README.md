@@ -48,3 +48,4 @@ Em `carros.json`, `"vendido": true` troca o preço por "Vendido" (com aviso e bo
 ## Páginas feitas à mão
 
 - `durango-2013/` e `lancha-cimitarra-270/` (cota náutica, WhatsApp do Fernando) não saem do gerador. A vitrine lê a linha do card da tag `<meta name="estoque-linha">` e a foto de `card.jpg`, quando existem.
+- Fotos e vídeos levam `?v=` (código da versão dos arquivos), gerado pelo `gerar.py` e pelo `gerar_home.py`: trocou foto, rode de novo para o navegador não mostrar a antiga. Nas páginas feitas à mão (durango, lancha) o código foi posto à mão.

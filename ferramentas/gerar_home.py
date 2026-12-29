@@ -42,12 +42,20 @@ def ler(pasta):
     }
 
 
+def versao(pasta):
+    import hashlib, glob
+    h = hashlib.md5()
+    for f in sorted(glob.glob(os.path.join(RAIZ, pasta, "*.jpg"))):
+        h.update(os.path.basename(f).encode()); h.update(str(os.path.getsize(f)).encode())
+    return h.hexdigest()[:8]
+
+
 def card(c):
     meta = c["linha"] or " · ".join(x for x in (c["ano"], f'{c["km"]} km' if c["km"] else "", (c["cambio"] or "").lower()) if x)
     preco = (f'<p class="pv"><small>Entrada</small>{E(c["preco"])}</p><p class="pc">{E(c["parc"])} · consórcio contemplado</p>'
              if c["cons"] else f'<p class="pv">{E(c["preco"])}</p>')
     return f'''<a class="carro" href="/{c["pasta"]}/" data-link data-auto="{1 if (c["cambio"] or "").lower().startswith("auto") else 0}" data-cons="{int(c["cons"])}">
-  <img src="/{c["pasta"]}/{c["foto"]}" alt="{E(c["nome"])}" loading="lazy" width="640" height="480">
+  <img src="/{c["pasta"]}/{c["foto"]}?v={versao(c["pasta"])}" alt="{E(c["nome"])}" loading="lazy" width="640" height="480">
   <div class="cx"><p class="mc">{E(c["marca"])}</p><h2>{E(c["nome"])}</h2><p class="vs">{E(c["ver"])}</p><p class="mt">{E(meta)}</p>{preco}<span class="vm">Ver fotos e detalhes</span></div>
 </a>'''
 

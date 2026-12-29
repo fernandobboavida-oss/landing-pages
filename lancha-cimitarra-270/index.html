@@ -39,7 +39,7 @@
 <section class="band">
   <div class="wrap lhero">
     <div>
-      <div class="vwrap"><video controls playsinline preload="none" poster="video-capa.jpg"><source src="video.mp4" type="video/mp4"></video></div>
+      <div class="vwrap"><video controls playsinline preload="none" poster="video-capa.jpg?v=f92e0077"><source src="video.mp4?v=f92e0077" type="video/mp4"></video></div>
       <p class="vcap" style="text-align:center">Vídeo da lancha, com legenda.</p>
     </div>
     <div class="card ficha">
@@ -73,7 +73,7 @@
 <section class="band" style="padding-top:0">
   <div class="wrap">
     <h2>A lancha na marina</h2>
-    <div class="vwrap" style="max-width:340px"><video controls playsinline preload="none" poster="marina-capa.jpg"><source src="marina.mp4" type="video/mp4"></video></div>
+    <div class="vwrap" style="max-width:340px"><video controls playsinline preload="none" poster="marina-capa.jpg?v=f92e0077"><source src="marina.mp4?v=f92e0077" type="video/mp4"></video></div>
   </div>
 </section>
 
@@ -161,7 +161,7 @@ const faq=[
 ["Por que a cota está à venda?","Por motivo de mudança.","principal","Falar no WhatsApp"]];
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
 const tr=document.getElementById("track");
-tr.innerHTML=Array.from({length:9},(_,i)=>`<figure class="v"><img src="site${i+1}.jpg" alt="Cimitarra 270, foto ${i+1}" loading="${i<2?"eager":"lazy"}" width="576" height="1024"></figure>`).join("");
+tr.innerHTML=Array.from({length:9},(_,i)=>`<figure class="v"><img src="site${i+1}.jpg?v=f92e0077" alt="Cimitarra 270, foto ${i+1}" loading="${i<2?"eager":"lazy"}" width="576" height="1024"></figure>`).join("");
 document.querySelectorAll("[data-g]").forEach(b=>b.addEventListener("click",()=>{const f=tr.querySelector("figure");tr.scrollBy({left:(+b.dataset.g)*(f.offsetWidth+12),behavior:"smooth"});}));
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATS}?text=${encodeURIComponent(msg(a.dataset.wa))}`;a.target="_blank";a.rel="noopener";});
 }

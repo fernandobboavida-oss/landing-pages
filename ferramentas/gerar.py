@@ -132,6 +132,15 @@ def gerar(p, c):
         s = s.replace("Informações do veículo conforme anúncio publicado em houseiguacucar.com.br", c["fonte"])
     # o modelo foi feito a partir de um City: confere que nada do exemplo sobrou (num City de verdade, o nome pode aparecer)
     assert ("City" in c["nome"] or "City" not in s) and "57.900" not in s and (c.get("fipe") == 64748 or "64.748" not in s), [l for l in s.split("\n") if "City" in l][:3]
+    # cache: a cada troca de foto ou vídeo o endereço muda (?v=...), para o navegador não mostrar o arquivo antigo
+    import hashlib, glob
+    pasta = os.path.join(RAIZ, p)
+    h = hashlib.md5()
+    for f in sorted(glob.glob(os.path.join(pasta, "*.jpg")) + glob.glob(os.path.join(pasta, "*.mp4"))):
+        h.update(os.path.basename(f).encode()); h.update(str(os.path.getsize(f)).encode()); h.update(open(f, "rb").read(65536))
+    v = h.hexdigest()[:8]
+    s = s.replace('src="site${i+1}.jpg"', 'src="site${i+1}.jpg?v=' + v + '"')
+    s = re.sub(r'((?:src|poster|href)="(?:site\d+|apresentacao|apresentacao-capa|externo|externo-capa|interno|interno-capa)\.(?:jpg|mp4))"', r'\1?v=' + v + '"', s)
     open(os.path.join(RAIZ, p, "index.html"), "w", encoding="utf-8").write(s)
 
 
