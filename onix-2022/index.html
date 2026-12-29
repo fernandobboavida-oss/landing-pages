@@ -39,7 +39,8 @@
       <p class="confia">Estamos há mais de 9 anos no mercado e já vendemos mais de mil carros. Sempre com transparência e anúncios reais.</p>
     </div>
     <div class="vbox">
-      <div class="foto-hero"><img src="site1.jpg?v=02ae39ff" alt="Onix Plus 2022, foto principal" width="1280" height="960" fetchpriority="high"></div>
+      <div class="vwrap hero-v"><video id="apres" data-autoplay src="apresentacao.mp4?v=d52a7170" poster="apresentacao-capa.jpg?v=d52a7170" autoplay muted loop playsinline webkit-playsinline preload="auto"></video><button type="button" class="som" id="som" data-som><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Toque para ouvir</button></div>
+      <p class="vcap">Apresentação do carro, gravada na loja.</p>
     </div>
     <div class="card ficha m-oculta">
       <div class="marca">CHEVROLET</div>
@@ -67,6 +68,16 @@
   <div class="wrap">
     <div class="galHead"><h2>Fotos</h2><div class="galNav"><button id="prev" aria-label="Fotos anteriores">‹</button><button id="next" aria-label="Próximas fotos">›</button></div></div>
     <div class="track" id="track" tabindex="0" aria-label="Fotos do Onix Plus 2022"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Veja o carro em vídeo</h2>
+    <div class="vids">
+      <div><div class="vwrap"><video aria-label="Vídeo do Onix Plus 2022 por fora" src="externo.mp4?v=d52a7170" poster="externo-capa.jpg?v=d52a7170" controls playsinline preload="none"></video></div></div>
+      <div><div class="vwrap"><video aria-label="Vídeo do Onix Plus 2022 por dentro" src="interno.mp4?v=d52a7170" poster="interno-capa.jpg?v=d52a7170" controls playsinline preload="none"></video></div></div>
+    </div>
   </div>
 </section>
 
@@ -169,7 +180,7 @@ const faq=[["O carro ainda está disponível?",`Pelo WhatsApp a gente confirma n
 document.getElementById("faq").innerHTML=faq.map(([p,r,k,b])=>`<details><summary>${esc(p)}</summary><div class="ans"><p>${esc(r)}</p><a class="btn sm ghost" data-wa="${k}" href="#">${esc(b)}</a></div></details>`).join("");
 
 const tr=document.getElementById("track");
-tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg?v=02ae39ff" alt="Onix Plus 2022, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
+tr.innerHTML=Array.from({length:CARRO.fotos},(_,i)=>`<figure><img src="site${i+1}.jpg?v=d52a7170" alt="Onix Plus 2022, foto ${i+1}" loading="${i<2?"eager":"lazy"}"></figure>`).join("");
 const go=d=>tr.scrollBy({left:d*(tr.clientWidth*.8),behavior:"smooth"});
 document.getElementById("prev").onclick=()=>go(-1);document.getElementById("next").onclick=()=>go(1);
 tr.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1);});
