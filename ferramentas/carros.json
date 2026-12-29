@@ -1354,5 +1354,70 @@
   "videos": true,
   "descricao": "VW Saveiro Cross 2017 cabine dupla 1.6 com capota marítima por R$ 74.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeo e fale pelo WhatsApp.",
   "og": "Cross cabine dupla 1.6, capota marítima. R$ 74.900. Fotos, vídeo e WhatsApp."
+ },
+ "city-2015": {
+  "nome": "City 2015",
+  "marca": "HONDA",
+  "ano": "2015/2015",
+  "km": 180642,
+  "cambio": "Automático CVT",
+  "combustivel": "Flex e GNV",
+  "cor": "Preto fosco",
+  "portas": 4,
+  "preco": 59900,
+  "fipe": 64643,
+  "fipe_mes": "dezembro 2026",
+  "versao_linha": "EX 1.5 16V · flex e GNV · automático CVT · 4 portas",
+  "selos": [
+   "GNV no documento",
+   "Sem passagem por leilão"
+  ],
+  "destaques": [
+   [
+    "Câmbio automático",
+    "CVT"
+   ],
+   [
+    "Kit gás",
+    "GNV no documento"
+   ],
+   [
+    "Interior em couro",
+    "bancos e forros conservados"
+   ],
+   [
+    "Ar digital",
+    "gelando bem"
+   ],
+   [
+    "Pintura preto fosco",
+    "com aerofólio"
+   ],
+   [
+    "Painel sem alertas",
+    "nem luz de injeção"
+   ]
+  ],
+  "opcionais": [],
+  "fotos": 13,
+  "doc": "",
+  "avaliacoes": [
+   [
+    "Tatiane T.",
+    "Adquirimos nosso 1 carro seminovo nesta loja e foi maravilhoso. Equipe atenciosa e honesta."
+   ],
+   [
+    "Joao G.",
+    "Fiquei muito satisfeito com o atendimento da loja! Deixei meu Civic e sai de T Cross."
+   ],
+   [
+    "Vitor S.",
+    "Desde o início do processo até a entrega do veículo e pós venda, cada etapa foi conduzida com eficiência e cordialidade …"
+   ]
+  ],
+  "videos": true,
+  "descricao": "Honda City 2015 EX 1.5 automático com GNV por R$ 59.900 na House Iguaçu Car, em Mesquita/RJ. Veja fotos, vídeos e fale pelo WhatsApp.",
+  "og": "EX 1.5 automático CVT com GNV, preto fosco. R$ 59.900. Fotos, vídeos e WhatsApp.",
+  "fonte": "Informações do veículo conforme fotos e vídeos do próprio carro"
  }
 }
